@@ -5,7 +5,6 @@ How this submission copy differs from the original project. No frozen data, mode
 ## Paths and references kept on purpose
 
 - `scripts_v3/config_v3.py`: `ROOT` and `RAW_ROOT` were the absolute paths of the original project. They are now computed from the location of the file, and a comment there names the old paths. `scripts_v3/` is frozen, so that comment stays.
-- `docs/analysis/model_choice.md`: a read-only audit. Its absolute paths record where each specification version was read, and none of them is used by this copy.
 - `V3_SPEC.md`, `MODELLING_SPEC.md` and the reports in `results_v3/` and `thesis_figures/03_source/inputs/` name files of the original project (raw data, EDA notes, earlier spec versions) that are not shipped. These files are frozen or MD5-cited, so they stay as written.
 - `app/package_manifest.json` and `app/static/validation_snapshot.json` name the generator scripts and licence file of the original project (`app/tools/...`, `LICENSE.txt`). Both files are MD5-checked, so they stay as written; the licence terms are in `NOTICE`.
 
@@ -52,7 +51,7 @@ How this submission copy differs from the original project. No frozen data, mode
 
 ## Documentation
 
-- A new `README.md`, plus `docs/analysis/model_validity_investigation.pdf`, `docs/analysis/model_choice.md` and `docs/analysis/results_registry.md`/`.json`.
+- A new `README.md`, plus `docs/analysis/model_validity_investigation.pdf` and `docs/analysis/results_registry.md`/`.json`.
 - `thesis_figures/` holds 16 main-text and 11 appendix figures, redrawn from the frozen files by `thesis_figures/03_source/make_figures.py`, with `FIGURE_LIST.md`.
 - The working notes, extra screenshots and earlier analyses that the app, tests and pipeline do not use were moved out of this copy.
 - `NOTICE` covers the Volve data terms, the copyright and the third-party licences.

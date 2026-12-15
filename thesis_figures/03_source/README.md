@@ -5,7 +5,6 @@
 | `make_figures.py` | Draws the 16 main-text figures `Fig01`-`Fig16` (PNG 300 dpi + PDF) into `../01_main_text` and runs the figure QA on each (text >= 9 pt, no overlap or clipping, style colours only, colour-blind and greyscale safe, family order, every number equal to its source file). |
 | `thesis_style.py` | The one design system: sizes, fonts, colours, hatches, legend and label helpers. |
 | `thesis_qa.py` | The QA checks used by `make_figures.py`. |
-| `make_preview.py` | `preview_main_text.pdf`: A4 pages with every figure at its real size and a caption box (Figure 1..16). Not part of the submission. |
 | `inputs/` | Byte-identical copies of the six files the figures need that exist only in the original project (the clean base table, the EDA, EDA v3 and cleaning reports, the EDA figure list, the out-of-range table and the smoothing summary); origins and MD5s in `inputs/INPUTS_MD5.csv`. |
 | `requirements.txt` | The package versions the figures were made with. |
 

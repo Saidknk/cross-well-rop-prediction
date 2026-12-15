@@ -71,7 +71,7 @@ MAE in m/h, lower is better. Macro values are averaged over the 8 well families.
 |---|---|---|---|---|
 | A. Nested procedure (pre-registered headline, 8 families) | 9.48 | 12.70 | 11.94 | Wilcoxon p = 0.109; calibration helped in 2 of 8 families; mean per-well R² −1.02, pooled R² +0.33 |
 | B. Deployed LightGBM (same 8 folds) | 9.59 | 11.11 | 11.94 | Wilcoxon p = 0.31; helped in 3 of 8 (F-1, F-12, F-15); mean per-well R² −1.04, pooled R² +0.33 |
-| C. Model comparison (each type fixed in every fold) | LightGBM 9.59, Ridge 9.76, Random Forest 12.53, training mean 15.18 | | | LightGBM had the lowest MAE ([docs/analysis/model_choice.md](docs/analysis/model_choice.md)) |
+| C. Model comparison (each type fixed in every fold) | LightGBM 9.59, Ridge 9.76, Random Forest 12.53, training mean 15.18 | | | LightGBM had the lowest MAE |
 | D. Locked test well F-4 (frozen model, evaluated once) | 41.67 | 37.76 | 32.64 | 824 scored depths; MAE 60.58 where an input is outside the typical range, 17.18 inside |
 | E. Post-freeze extension (uses the measured ROP) | rolling recalibration 5.18 | | trailing mean 5.13 | mean per-well R² +0.40 for both; Wilcoxon p = 0.64; rolling better in 3 of 8 families |
 
@@ -110,7 +110,7 @@ The full pipeline is in `scripts_v3/`. Its run order is in `scripts_v3/README.md
 | `data_v3/` | The frozen dataset, the cleaned reference and the base-data coverage check |
 | `results_v3/` | Frozen results: `package/` (model files the app loads), `modelling/` (nested LOWO, final model, F-4 test, rolling), `eda/`, `RESULTS_SUMMARY_v3.md` |
 | `thesis_figures/` | 16 main-text figures, 11 appendix figures, their source scripts and `FIGURE_LIST.md` |
-| `docs/` | Interim report, analysis documents, results registry, changelog |
+| `docs/` | Analysis documents (R² investigation, results registry) and changelog |
 | `V3_SPEC.md`, `MODELLING_SPEC.md` | The pre-registration (frozen, MD5-checked) |
 | `setup.bat`, `run_app.bat`, `run_tests.bat` | One-click setup, app and tests on Windows |
 | `requirements.txt` | Exact library versions |
@@ -139,7 +139,6 @@ python -B -m unittest discover -s app/tests -p "test_*.py"
 | Document | Content |
 |---|---|
 | [docs/analysis/model_validity_investigation.pdf](docs/analysis/model_validity_investigation.pdf) | Overfitting, prediction bias, the negative per-well R², and the rolling recalibration (Section 8) |
-| [docs/analysis/model_choice.md](docs/analysis/model_choice.md) | How LightGBM was chosen, using the frozen selection rule of `MODELLING_SPEC.md` |
 | [docs/analysis/results_registry.md](docs/analysis/results_registry.md) | Every result number, with its source and scope (same data in [results_registry.json](docs/analysis/results_registry.json)) |
 | [thesis_figures/FIGURE_LIST.md](thesis_figures/FIGURE_LIST.md) | What each thesis figure shows, with its key numbers and scope |
 | [docs/CHANGELOG.md](docs/CHANGELOG.md) | How this copy differs from the original project |
