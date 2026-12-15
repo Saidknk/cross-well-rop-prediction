@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" width="240" height="170" role="img" aria-labelledby="history_logbook-title history_logbook-desc" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
+<title id="history_logbook-title">A drilling logbook</title>
+<desc id="history_logbook-desc">A clipboard with a logbook page: a few logged runs and a small chart. Each run is saved, so it can be traced and repeated.</desc>
+<rect width="240" height="170" rx="14" fill="#F0F3F7"/>
+<rect x="60" y="18" width="120" height="142" rx="10" fill="#3E5470"/>
+<rect x="70" y="30" width="100" height="122" rx="4" fill="#FFFFFF"/>
+<rect x="96" y="10" width="48" height="18" rx="5" fill="#8695A8"/><rect x="108" y="14" width="24" height="6" rx="3" fill="#C9D4E2"/>
+<circle cx="80" cy="46" r="3.5" fill="#2E6DAD"/><path d="M88 46H158" stroke="#C9D4E2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="80" cy="60" r="3.5" fill="#2C7A5B"/><path d="M88 60H144" stroke="#C9D4E2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="80" cy="74" r="3.5" fill="#C98A1B"/><path d="M88 74H130" stroke="#C9D4E2" stroke-width="3" stroke-linecap="round"/>
+<path d="M80 96V140H160" fill="none" stroke="#8695A8" stroke-width="1.5"/>
+<path d="M84 130L98 116L112 122L126 104L140 110L154 98" fill="none" stroke="#1F3A5F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="154" cy="98" r="3.5" fill="#C98A1B"/>
+<circle cx="172" cy="34" r="12" fill="#2C7A5B"/><path d="M166 34l4 4 8-8" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

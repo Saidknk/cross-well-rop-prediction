@@ -1,0 +1,95 @@
+# Streamlit 1.65 configuration. Script-level config: read when the app is started with
+# `streamlit run app\app.py` from the project folder. Colours are tokens; no series colour on any control.
+# One brand accent (#1F3A5F) for primary controls and links, a light page background with
+# (cool light grey #F5F7FA, white sidebar and cards, cool #F0F3F7 table headers; no warm tones)
+# white cards, and semantic red / amber for errors and warnings (desk analysis tool, not a control-room HMI).
+
+[server]
+address = "localhost"
+enableStaticServing = true
+headless = true
+# No source-file watcher. After every script run the watcher walks the imported modules;
+# on a cold start that held back the delivery of the first Home page by 3-7 s (measured). The app is run, not
+# edited, by its users; after a code change, restart the server.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+# Streamlit 1.65 shows an "install the Streamlit agent skills" pop-up at the top right of the page, and
+# the start-up lines "Help agents write better Streamlit apps?", when an AI coding agent is installed on the computer
+# and the server is not headless (run_app.bat starts it with --server.headless false, so the browser opens). This
+# Streamlit option switches both off (streamlit/web/skills.py nudge_suppression_reason, streamlit/web/bootstrap.py).
+# It also leaves out Streamlit's own "You can now view your Streamlit app" lines; run_app.bat prints the address.
+hideWelcomeMessage = true
+
+[client]
+# No stack traces or developer tools in the UI; tracebacks stay in the server log
+showErrorDetails = "none"
+showErrorLinks = false
+toolbarMode = "viewer"
+
+[theme]
+# Light theme only: base = "light" and no [theme.dark] section, so the app
+# always renders light, whatever the viewer's system setting is.
+base = "light"
+font = "IBM Plex Sans, Segoe UI, system-ui, Arial, sans-serif"
+headingFont = "IBM Plex Sans, Segoe UI, system-ui, Arial, sans-serif"
+codeFont = "IBM Plex Mono, Consolas, ui-monospace, Courier New, monospace"
+baseFontSize = 14
+baseFontWeight = 400
+headingFontSizes = ["24px", "18px", "16px", "14px", "14px", "14px"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontSize = "32px"
+metricValueFontWeight = 400
+codeFontSize = "12px"
+baseRadius = "6px"
+buttonRadius = "4px"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = true
+primaryColor = "#1F3A5F"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1A1A1A"
+borderColor = "#7A8594"
+dataframeBorderColor = "#E4E7EC"
+dataframeHeaderBackgroundColor = "#F0F3F7"
+dataframeHeaderTextColor = "#4D4D4D"
+linkColor = "#1F3A5F"
+codeTextColor = "#1A1A1A"
+codeBackgroundColor = "#FFFFFF"
+redColor = "#C62828"
+orangeColor = "#B26A00"
+redBackgroundColor = "#FDECEA"
+orangeBackgroundColor = "#FFF4E0"
+redTextColor = "#B71C1C"
+orangeTextColor = "#8A5200"
+blueColor = "#1F3A5F"
+grayColor = "#767676"
+blueBackgroundColor = "#EAF0F7"
+grayBackgroundColor = "#FFFFFF"
+blueTextColor = "#1A1A1A"
+grayTextColor = "#4D4D4D"
+greenColor = "#767676"
+yellowColor = "#B26A00"
+yellowBackgroundColor = "#FFF4E0"
+yellowTextColor = "#8A5200"
+violetColor = "#767676"
+chartCategoricalColors = ["#1A1A1A", "#D08000", "#0072B2"]
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/IBMPlexSans-Regular.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/IBMPlexSans-SemiBold.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "IBM Plex Mono"
+url = "app/static/fonts/IBMPlexMono-Regular.woff2"
+weight = 400

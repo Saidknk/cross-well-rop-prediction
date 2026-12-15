@@ -1,0 +1,8 @@
+# figure scripts (Python 3.13.7); pixel-identical output needs these versions and the DejaVu Sans font
+# bundled with matplotlib (IBM Plex Sans is used instead if it is installed)
+matplotlib==3.11.0
+numpy==2.4.4
+pandas==3.0.3
+scipy==1.18.0
+pillow==13.0.0
+pypdf==7.3.0

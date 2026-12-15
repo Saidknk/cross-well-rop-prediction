@@ -1,0 +1,1457 @@
+outer,type,config,inner_family,zero_shot_MAE,dataset_md5
+F-1,Dummy,Dummy,F-10,14.874381536982186,fb223b181139cfb1b533302e229ee9e3
+F-1,Dummy,Dummy,F-11,7.1026419266920895,fb223b181139cfb1b533302e229ee9e3
+F-1,Dummy,Dummy,F-12,16.43177664458551,fb223b181139cfb1b533302e229ee9e3
+F-1,Dummy,Dummy,F-14,13.022220848798835,fb223b181139cfb1b533302e229ee9e3
+F-1,Dummy,Dummy,F-15,13.474669611153757,fb223b181139cfb1b533302e229ee9e3
+F-1,Dummy,Dummy,F-7,20.832793200463215,fb223b181139cfb1b533302e229ee9e3
+F-1,Dummy,Dummy,F-9,30.30995120144449,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=0.1,F-10,7.432624912894158,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=0.1,F-11,15.217097676185219,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=0.1,F-12,16.779255946421575,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=0.1,F-14,11.358989309196392,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=0.1,F-15,4.201753504426427,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=0.1,F-7,11.856008902444188,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=0.1,F-9,14.5350252257838,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=1,F-10,7.503362503154769,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=1,F-11,15.085737977587916,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=1,F-12,16.73343337791127,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=1,F-14,11.329778345866448,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=1,F-15,4.194701794809896,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=1,F-7,11.846527246590501,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=1,F-9,14.476381011413803,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=10,F-10,7.973989537265764,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=10,F-11,14.575504742084709,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=10,F-12,16.388471470434737,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=10,F-14,11.087570773039777,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=10,F-15,4.085571178789076,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=10,F-7,11.757847939266215,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=10,F-9,14.230089177920876,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=100,F-10,8.675523485461975,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=100,F-11,13.335209524434035,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=100,F-12,15.301393736907356,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=100,F-14,10.266421793350192,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=100,F-15,3.6034292753792228,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=100,F-7,11.33597823448719,fb223b181139cfb1b533302e229ee9e3
+F-1,Ridge,Ridge | alpha=100,F-9,14.451344065576572,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-10,16.38468023555199,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-11,11.237925645756496,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-12,12.837968347255844,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-14,11.570967122832897,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-15,7.1909163515335415,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-7,14.1851471342492,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-9,29.426757122488347,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-10,18.451753083954735,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-11,11.148807663547776,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-12,12.173033288932348,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-14,11.15946391177847,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-15,7.7107960034440515,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-7,14.433426256325298,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-9,26.309728138396018,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-10,18.821368342324792,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-11,9.745411293720236,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-12,13.211149309463325,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-14,10.516910267384123,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-15,7.584183246709727,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-7,12.983617901399581,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-9,22.5992756878454,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-10,16.887158604246295,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-11,10.755363832967147,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-12,13.02340687582941,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-14,9.786721289511831,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-15,7.478217772293704,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-7,14.160513542994813,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-9,29.05167452380693,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-10,18.73451694002962,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-11,11.011800012058613,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-12,12.111926808171281,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-14,9.917457483110466,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-15,7.8014932033994056,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-7,14.40161214361538,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-9,26.36319078755096,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-10,18.791796180363146,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-11,9.765974520265836,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-12,13.213361600621173,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-14,9.9895992582808,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-15,7.566115828041576,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-7,12.996402911894712,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-9,22.591924040444024,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-10,16.49107495030535,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-11,11.151154476646296,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-12,12.927464455452233,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-14,11.590466384014505,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-15,7.150243916634286,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-7,14.298109643559254,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-9,29.467151723824024,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-10,18.517039773227506,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-11,11.154780420693509,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-12,12.156136941630447,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-14,11.160677671743928,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-15,7.708628458249584,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-7,14.426476962460491,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-9,26.32937273062618,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-10,18.820567235587777,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-11,9.744703330559856,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-12,13.211149309463325,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-14,10.516910267384123,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-15,7.583841470860401,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-7,12.983617901399581,fb223b181139cfb1b533302e229ee9e3
+F-1,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-9,22.5992756878454,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-10,17.840498979626926,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-11,10.224354935674036,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-12,13.1114608743833,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-14,8.958098473473038,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-15,4.015908950339403,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-7,15.674786316899286,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-9,18.978307732801184,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-10,16.40174992152172,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-11,10.081671800579212,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-12,13.364476347479808,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-14,8.462099171495854,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-15,4.400063273902482,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-7,16.68355171101067,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-9,15.720980275990843,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-10,18.605941149262865,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-11,10.408511237972862,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-12,13.094869762304368,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-14,8.508481465392633,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-15,4.408796789639238,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-7,17.452742241278454,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-9,19.96875937397626,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-10,16.829591855286427,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-11,11.282818483212061,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-12,12.169596824380559,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-14,8.783589744824768,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-15,4.443367066542829,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-7,17.789061040962313,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-9,18.165332824609983,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-10,18.47701558161046,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-11,12.070001597408343,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-12,12.976378998588427,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-14,8.833690606171041,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-15,4.77013584665932,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-7,16.765343909260533,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-9,22.557094949546794,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-10,17.304939831056448,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-11,11.322288657032935,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-12,12.238003629215347,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-14,9.237434932844465,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-15,4.404506881810551,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-7,17.54940961669512,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-9,19.21320649622737,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-10,18.466979182685808,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-11,12.980926371818093,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-12,12.557475355971935,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-14,9.064450194095755,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-15,4.546830188660838,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-7,18.611493709769718,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-9,22.64000671339743,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-10,17.662015204600447,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-11,11.961295083173383,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-12,11.643701932718963,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-14,9.74224208939195,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-15,5.16705718721663,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-7,19.904401578899446,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-9,20.299442286932265,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-10,18.119929673259318,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-11,12.792145196892143,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-12,13.16349756386327,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-14,8.894956230717503,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-15,5.578881817459471,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-7,19.69279676717702,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-9,20.360042807187945,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-10,15.788050566848378,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-11,11.749919729567539,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-12,11.539236968831469,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-14,8.124147087838614,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-15,5.647627749137918,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-7,18.890761804559922,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-9,19.953206913828478,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-10,19.102452789992302,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-11,13.221976954510325,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-12,12.932389473340729,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-14,8.640237539164104,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-15,5.463506090160963,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-7,19.587267873394907,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-9,21.971622409107493,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-10,16.170810538568396,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-11,12.228362829633198,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-12,11.891178049372808,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-14,8.253416942979722,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-15,6.013861917320121,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-7,19.292207969834347,fb223b181139cfb1b533302e229ee9e3
+F-1,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-9,21.12259997332344,fb223b181139cfb1b533302e229ee9e3
+F-10,Dummy,Dummy,F-1,7.643466451797242,fb223b181139cfb1b533302e229ee9e3
+F-10,Dummy,Dummy,F-11,7.338950898708434,fb223b181139cfb1b533302e229ee9e3
+F-10,Dummy,Dummy,F-12,15.616602932411011,fb223b181139cfb1b533302e229ee9e3
+F-10,Dummy,Dummy,F-14,12.013914475747969,fb223b181139cfb1b533302e229ee9e3
+F-10,Dummy,Dummy,F-15,15.056625930319111,fb223b181139cfb1b533302e229ee9e3
+F-10,Dummy,Dummy,F-7,19.035630817909894,fb223b181139cfb1b533302e229ee9e3
+F-10,Dummy,Dummy,F-9,28.41045784483672,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=0.1,F-1,9.281192859538633,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=0.1,F-11,6.023245810544053,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=0.1,F-12,14.571763093334754,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=0.1,F-14,12.142014561853532,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=0.1,F-15,5.769024945602812,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=0.1,F-7,11.779959120897194,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=0.1,F-9,19.309586377968696,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=1,F-1,9.28301804991657,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=1,F-11,6.0290674880103,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=1,F-12,14.579397485338959,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=1,F-14,12.128280996313643,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=1,F-15,5.823555797816135,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=1,F-7,11.77043969919488,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=1,F-9,19.236758166118218,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=10,F-1,9.283866075123196,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=10,F-11,6.076649472781133,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=10,F-12,14.61948112580278,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=10,F-14,12.005701197208547,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=10,F-15,6.132341230438385,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=10,F-7,11.672392924162496,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=10,F-9,18.79518350108651,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=100,F-1,9.423391519388497,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=100,F-11,6.151583371113392,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=100,F-12,14.176228794126745,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=100,F-14,11.331230274840287,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=100,F-15,6.703781548547898,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=100,F-7,11.242816579444035,fb223b181139cfb1b533302e229ee9e3
+F-10,Ridge,Ridge | alpha=100,F-9,18.281340483772542,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-1,10.04153133419835,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-11,7.040057799899094,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-12,16.097088711395262,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-14,11.329398395035067,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-15,6.712861430413635,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-7,15.563605669653967,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-9,26.816759429486986,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-1,9.865732733487965,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-11,7.039605446983425,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-12,15.497451787402223,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-14,10.463158799700546,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-15,7.077474174344574,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-7,15.496224122580086,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-9,24.16006932934915,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-1,9.664318452501025,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-11,6.704404784919557,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-12,15.646384683470295,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-14,9.93095489800914,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-15,7.313672160993453,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-7,14.920163798492617,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-9,20.512309642720115,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-1,9.58134972493453,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-11,7.004953713386967,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-12,15.698624967776043,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-14,9.823405420087417,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-15,7.4664678478536075,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-7,15.352261186005771,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-9,26.985946513820213,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-1,9.63985783244869,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-11,6.966242757045994,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-12,15.412542525207938,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-14,9.541294528064013,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-15,7.40884126814371,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-7,15.382847433272534,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-9,24.465167431836257,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-1,9.630236915284508,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-11,6.695561245783701,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-12,15.672905336959406,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-14,9.460939820234827,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-15,7.493064889066626,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-7,14.953601573092012,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-9,20.57164978919573,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-1,10.029413499161901,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-11,6.988746016554037,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-12,15.99837776442511,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-14,11.437056506785988,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-15,6.755713910856949,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-7,15.49748570041648,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-9,26.617472351019035,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-1,9.863529323484736,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-11,7.031116856467632,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-12,15.51423375899069,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-14,10.420277000807516,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-15,7.095654138238018,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-7,15.478716513655073,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-9,24.27712696494386,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-1,9.664270293373805,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-11,6.701497495832506,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-12,15.648137069935604,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-14,9.91681283801405,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-15,7.314720314329527,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-7,14.913613725526744,fb223b181139cfb1b533302e229ee9e3
+F-10,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-9,20.51027565137018,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-1,9.400497842784983,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-11,6.438088357943082,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-12,13.392455925804178,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-14,10.192983158686076,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-15,8.065352374374786,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-7,12.995089422598529,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-9,15.015181841357958,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-1,9.260809336284876,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-11,6.441775686740729,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-12,12.618105150852955,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-14,10.9179431779951,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-15,8.041608265749968,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-7,13.719783760683825,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-9,14.127321095148616,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-1,9.782241707832792,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-11,6.2514282662401115,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-12,13.99960697375906,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-14,10.165816456223636,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-15,8.323045983947742,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-7,15.380854228140686,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-9,17.35667504231487,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-1,9.747592159857101,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-11,6.221663730374792,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-12,14.063878352768977,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-14,10.91514137953113,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-15,9.195796641008355,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-7,15.639134324420892,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-9,15.076012121540904,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-1,9.62820127912108,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-11,5.952858234762451,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-12,14.357640256511338,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-14,10.631961977403902,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-15,7.985988960782903,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-7,17.363929035817634,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-9,17.21430802133786,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-1,9.502988889472775,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-11,6.324196144108789,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-12,14.064054803707581,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-14,11.313914802613548,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-15,8.531122449183554,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-7,15.348697915236235,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-9,15.92646540533272,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-1,9.942714273563618,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-11,6.159196909377873,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-12,14.660224892755592,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-14,12.192531816352652,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-15,8.31516527427331,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-7,18.67382217113002,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-9,18.31472345662165,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-1,9.872718163675456,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-11,6.412605862354396,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-12,14.561980629974013,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-14,13.115576198717061,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-15,8.56564455138399,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-7,18.11595058746927,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-9,15.922824999352208,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-1,10.241789801858793,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-11,7.1240042364329454,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-12,14.931857802837909,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-14,11.209859439219017,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-15,8.184656804184588,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-7,17.364736719572324,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-9,20.48085025322382,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-1,9.493796024548447,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-11,6.752477166451449,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-12,15.71528203605115,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-14,10.65631367411988,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-15,8.405625569733022,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-7,15.13736233602795,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-9,16.288713400239146,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-1,10.715471733050604,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-11,7.133878202186696,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-12,13.746743760144904,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-14,9.58873579791483,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-15,7.5425356677088224,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-7,19.024195530640988,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-9,21.803548885554108,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-1,9.803033075410179,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-11,6.740404315592318,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-12,15.303131983664517,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-14,10.031406371939628,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-15,7.816289463978286,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-7,16.943455467703554,fb223b181139cfb1b533302e229ee9e3
+F-10,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-9,17.475609733390638,fb223b181139cfb1b533302e229ee9e3
+F-11,Dummy,Dummy,F-1,7.671009351282419,fb223b181139cfb1b533302e229ee9e3
+F-11,Dummy,Dummy,F-10,15.014405996328149,fb223b181139cfb1b533302e229ee9e3
+F-11,Dummy,Dummy,F-12,16.133956022597463,fb223b181139cfb1b533302e229ee9e3
+F-11,Dummy,Dummy,F-14,12.66039141555609,fb223b181139cfb1b533302e229ee9e3
+F-11,Dummy,Dummy,F-15,13.64459828690976,fb223b181139cfb1b533302e229ee9e3
+F-11,Dummy,Dummy,F-7,20.176601251354203,fb223b181139cfb1b533302e229ee9e3
+F-11,Dummy,Dummy,F-9,29.609434310298226,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=0.1,F-1,18.335555248814785,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=0.1,F-10,4.4884451750503045,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=0.1,F-12,14.524221504080884,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=0.1,F-14,13.151215964270063,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=0.1,F-15,3.899133191451621,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=0.1,F-7,12.438778166572584,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=0.1,F-9,8.789275756136737,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=1,F-1,18.229379475363718,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=1,F-10,4.519851722745439,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=1,F-12,14.485051651715752,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=1,F-14,13.10085176938335,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=1,F-15,3.945008790194474,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=1,F-7,12.411096425210117,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=1,F-9,8.75690983679196,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=10,F-1,17.820466961735022,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=10,F-10,4.708229348293332,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=10,F-12,14.305370923794039,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=10,F-14,12.744314265639671,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=10,F-15,4.2283049322921,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=10,F-7,12.342136914147403,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=10,F-9,8.575853891403366,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=100,F-1,16.75023015329507,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=100,F-10,4.987462917891157,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=100,F-12,13.986450264308838,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=100,F-14,11.562527152202554,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=100,F-15,4.700765983996903,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=100,F-7,12.231554650055656,fb223b181139cfb1b533302e229ee9e3
+F-11,Ridge,Ridge | alpha=100,F-9,8.4853120676429,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-1,11.148021518912863,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-10,2.9333391979213497,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-12,15.701623754591488,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-14,11.475447802511248,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-15,5.753554600494614,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-7,17.466939235143812,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-9,27.097105823153054,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-1,10.92629140458252,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-10,2.8843375706443037,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-12,16.77744301584195,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-14,11.076329520792621,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-15,5.9649177687160355,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-7,18.15836676798283,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-9,24.287369394194425,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-1,8.350881869819702,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-10,3.041305058008316,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-12,19.961303492715576,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-14,10.217860121855177,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-15,6.767489035128984,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-7,15.831035874284503,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-9,20.83687437327567,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-1,10.493672732892941,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-10,2.960152293991092,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-12,15.56814701515858,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-14,9.182006642618635,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-15,6.070978873724096,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-7,17.435250646274646,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-9,26.521166351795497,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-1,10.593054818134313,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-10,2.874863680964456,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-12,16.71155302242705,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-14,9.17179035400081,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-15,6.093370299113582,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-7,18.330721141341094,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-9,24.369311628192488,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-1,8.333741407181893,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-10,3.048503875043605,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-12,19.98972796181525,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-14,9.43257697900687,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-15,6.739493076313865,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-7,15.817371774507109,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-9,20.917455631750453,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-1,10.99503404216579,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-10,2.970267610596901,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-12,15.67752748362104,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-14,11.283987167948847,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-15,5.658774910211715,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-7,17.340301481914807,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-9,27.033753467969117,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-1,10.925327145917809,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-10,2.8887436038652887,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-12,16.839551787375747,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-14,10.97750529139247,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-15,5.917408691166361,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-7,18.143076590814324,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-9,24.25057666116732,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-1,8.34831384677268,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-10,3.050554975571043,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-12,19.97542649967923,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-14,10.218985686029761,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-15,6.759068354035762,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-7,15.831035874284503,fb223b181139cfb1b533302e229ee9e3
+F-11,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-9,20.836865314476803,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-1,8.999429337387964,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-10,3.6578782413299327,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-12,16.270313341241238,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-14,10.172114645705209,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-15,6.736720005781348,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-7,16.31762433752163,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-9,13.547477162831095,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-1,8.901488111671876,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-10,2.78353453395511,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-12,16.732152525307253,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-14,9.051854262990853,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-15,7.039200500407992,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-7,18.195997846562225,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-9,12.516617259664402,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-1,9.831241467548988,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-10,4.775384590187661,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-12,17.463990996401726,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-14,10.574160704962107,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-15,6.7045501900024265,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-7,17.39485522031673,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-9,16.407124547218906,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-1,9.561663849328623,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-10,4.2371109542524215,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-12,17.064155476569216,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-14,8.370512996168985,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-15,6.8746351462907835,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-7,19.900704066315658,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-9,14.007330434071333,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-1,10.363230034992458,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-10,2.860949010844761,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-12,16.56955880522722,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-14,9.423809173512133,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-15,6.683673751267963,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-7,20.215390042531855,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-9,15.185643014880794,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-1,9.23215435429226,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-10,2.8779638140392407,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-12,18.18052072463252,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-14,8.733104718370717,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-15,7.11909123423101,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-7,18.630779367905106,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-9,15.351030197904176,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-1,11.640807830892316,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-10,3.3908076985864763,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-12,16.60188263124635,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-14,9.258616170701416,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-15,6.6576473540797005,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-7,23.107435619579253,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-9,16.5845743428928,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-1,10.487794453453112,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-10,3.944052475341161,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-12,19.96029382449465,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-14,8.750287421817792,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-15,7.021693224626238,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-7,21.15170845024241,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-9,19.227207358413796,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-1,11.086356156081928,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-10,3.44431882302654,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-12,16.630500159158746,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-14,9.42795355402643,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-15,6.844793889467165,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-7,21.250762657800973,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-9,20.90933948268259,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-1,9.667729449850615,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-10,4.222189680255194,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-12,20.732120601750285,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-14,9.36200996429703,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-15,6.848417335271432,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-7,17.940613986948993,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-9,18.647412607448235,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-1,13.034117690548896,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-10,3.5267473716432076,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-12,17.056953249895127,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-14,8.533362839665639,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-15,6.918589401870294,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-7,22.535340819434914,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-9,22.453012299755716,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-1,10.327715931928122,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-10,4.530198735486321,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-12,19.73995727237585,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-14,8.043262430539212,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-15,6.514583169199268,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-7,20.0650426189957,fb223b181139cfb1b533302e229ee9e3
+F-11,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-9,20.851058485723172,fb223b181139cfb1b533302e229ee9e3
+F-12,Dummy,Dummy,F-1,8.181587850220996,fb223b181139cfb1b533302e229ee9e3
+F-12,Dummy,Dummy,F-10,13.340002129775401,fb223b181139cfb1b533302e229ee9e3
+F-12,Dummy,Dummy,F-11,7.044520378203544,fb223b181139cfb1b533302e229ee9e3
+F-12,Dummy,Dummy,F-14,13.43509849796482,fb223b181139cfb1b533302e229ee9e3
+F-12,Dummy,Dummy,F-15,11.994965784718495,fb223b181139cfb1b533302e229ee9e3
+F-12,Dummy,Dummy,F-7,21.485608032707916,fb223b181139cfb1b533302e229ee9e3
+F-12,Dummy,Dummy,F-9,30.961021213985607,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=0.1,F-1,10.062131943476412,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=0.1,F-10,5.470008744537735,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=0.1,F-11,6.311501210447957,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=0.1,F-14,11.910265448886317,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=0.1,F-15,5.778609464391317,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=0.1,F-7,11.323666155594601,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=0.1,F-9,16.611326577450768,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=1,F-1,10.050577537455553,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=1,F-10,5.462881060402976,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=1,F-11,6.31580587948934,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=1,F-14,11.893868221590385,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=1,F-15,5.777699791369846,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=1,F-7,11.314823927459212,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=1,F-9,16.542747931439315,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=10,F-1,9.99452666291095,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=10,F-10,5.392163399086937,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=10,F-11,6.351206618021894,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=10,F-14,11.739602119662532,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=10,F-15,5.709427445433061,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=10,F-7,11.236413434722518,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=10,F-9,16.087564143601654,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=100,F-1,9.91218660245123,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=100,F-10,4.944872559698398,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=100,F-11,6.29213070595358,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=100,F-14,10.983525244995128,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=100,F-15,5.10776177546862,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=100,F-7,11.025225867392447,fb223b181139cfb1b533302e229ee9e3
+F-12,Ridge,Ridge | alpha=100,F-9,15.218946846546649,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-1,12.456700839308125,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-10,3.0875246288239757,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-11,6.967529601639441,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-14,9.51527568531279,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-15,9.743486255749032,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-7,19.09730925825225,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-9,22.78553013965511,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-1,11.641265062790012,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-10,3.051364114681713,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-11,6.920310191419038,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-14,9.266583677914953,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-15,10.53580895539816,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-7,19.27767758126051,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-9,20.803106522074113,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-1,9.533932715394974,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-10,3.199653919653203,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-11,6.73181425713045,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-14,11.788735632473598,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-15,10.891489358726881,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-7,17.05683924543189,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-9,18.324097334469336,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-1,12.226337509732279,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-10,3.0242859008852707,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-11,6.650945385994479,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-14,9.158461826094728,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-15,10.456541969987548,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-7,18.714535988828892,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-9,22.09808499189666,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-1,11.498478461115571,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-10,3.0363711888274767,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-11,6.704099439153222,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-14,9.132081392137518,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-15,10.624600400368799,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-7,19.08790607140971,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-9,20.89411366955192,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-1,9.524089009985232,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-10,3.1976086973974622,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-11,6.580516142663194,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-14,11.849240767775424,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-15,10.915207944800757,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-7,17.05387024613133,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-9,18.274811694200395,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-1,12.50817244122835,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-10,3.0751329361338278,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-11,6.964642963568361,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-14,9.47259472852646,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-15,9.885069959439777,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-7,19.202234502419266,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-9,22.709875004455714,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-1,11.639516891765437,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-10,3.025341821096978,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-11,6.9314416683827496,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-14,9.280939124031109,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-15,10.539812649700487,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-7,19.281058526191504,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-9,20.906500185916414,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-1,9.533932715394974,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-10,3.198903897752197,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-11,6.740068307382572,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-14,11.779034616247833,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-15,10.842076315835653,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-7,17.056850817407547,fb223b181139cfb1b533302e229ee9e3
+F-12,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-9,18.324657365497373,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-1,10.226248705618843,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-10,2.7750684190801502,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-11,6.63906896397139,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-14,11.955211776363608,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-15,8.014302078911468,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-7,18.634966349134462,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-9,16.488621763494688,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-1,9.907010167970302,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-10,2.787286222720232,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-11,6.449237017816277,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-14,12.20339037188051,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-15,7.42572430595213,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-7,18.8224409318411,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-9,16.130215940283026,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-1,10.51156654562519,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-10,2.959895389004371,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-11,6.337119133240694,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-14,11.393076123798858,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-15,7.650876934643737,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-7,21.80524109873728,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-9,19.61253724474616,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-1,10.696520740261315,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-10,3.925110725362306,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-11,6.690573523795424,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-14,11.456008027108053,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-15,8.821738229421555,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-7,20.126050702968477,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-9,20.08216706414612,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-1,10.119499174716168,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-10,2.6977152577217236,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-11,6.458059657981168,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-14,11.236000449805926,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-15,10.594544667457647,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-7,19.90692361284227,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-9,19.44533687064692,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-1,10.373308502242002,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-10,2.943807818395134,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-11,6.693391227492604,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-14,11.26604275882764,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-15,10.11851791236313,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-7,18.825151240625175,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-9,18.561812501406624,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-1,11.052825712361201,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-10,3.631459784612835,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-11,6.637245087596743,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-14,10.752201546250705,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-15,11.03967851417433,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-7,21.707255770899856,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-9,19.643731621499636,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-1,11.0785760592292,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-10,3.465599689272271,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-11,6.885837479467341,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-14,11.496336460904653,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-15,10.468662131987422,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-7,20.740208522926654,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-9,19.316322437292605,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-1,11.201172289429719,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-10,2.763771693177129,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-11,6.577102192663149,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-14,10.739235416651322,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-15,11.386372557734592,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-7,21.420998646038626,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-9,22.968197881575552,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-1,10.882424497556164,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-10,4.390744791677699,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-11,6.976676221730529,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-14,12.045628345959752,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-15,10.50052942610778,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-7,17.05668909306976,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-9,15.221923440332574,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-1,11.444709022581478,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-10,3.736924247089608,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-11,6.454427161788898,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-14,9.881406741269597,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-15,10.698956767070014,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-7,22.935773471530243,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-9,23.00738176201406,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-1,11.185305104130487,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-10,4.6382369422195335,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-11,6.875618824506344,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-14,10.621725785945761,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-15,10.562210060277728,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-7,19.743466394514915,fb223b181139cfb1b533302e229ee9e3
+F-12,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-9,18.471957125839836,fb223b181139cfb1b533302e229ee9e3
+F-14,Dummy,Dummy,F-1,8.094790618917186,fb223b181139cfb1b533302e229ee9e3
+F-14,Dummy,Dummy,F-10,13.547873269275547,fb223b181139cfb1b533302e229ee9e3
+F-14,Dummy,Dummy,F-11,7.050823539316943,fb223b181139cfb1b533302e229ee9e3
+F-14,Dummy,Dummy,F-12,16.642339345343846,fb223b181139cfb1b533302e229ee9e3
+F-14,Dummy,Dummy,F-15,12.20083447525538,fb223b181139cfb1b533302e229ee9e3
+F-14,Dummy,Dummy,F-7,21.303005488265534,fb223b181139cfb1b533302e229ee9e3
+F-14,Dummy,Dummy,F-9,30.771692800709676,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=0.1,F-1,9.68050194174933,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=0.1,F-10,7.851335482695189,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=0.1,F-11,6.524755802588631,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=0.1,F-12,18.639498448410023,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=0.1,F-15,4.233095484383731,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=0.1,F-7,12.6763279498365,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=0.1,F-9,15.51228925089609,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=1,F-1,9.666143993632625,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=1,F-10,7.886556614227188,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=1,F-11,6.499475714096425,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=1,F-12,18.602729054515482,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=1,F-15,4.174462069630025,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=1,F-7,12.671280967743602,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=1,F-9,15.446903535619297,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=10,F-1,9.521940008687029,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=10,F-10,8.111727177913085,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=10,F-11,6.359583095879464,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=10,F-12,18.229444181634992,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=10,F-15,3.8439627823576217,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=10,F-7,12.612454497362162,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=10,F-9,14.996149366099607,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=100,F-1,9.38426493829699,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=100,F-10,8.278682304414582,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=100,F-11,6.202634895825822,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=100,F-12,17.03185611660906,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=100,F-15,3.3948225702539805,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=100,F-7,12.210074038044153,fb223b181139cfb1b533302e229ee9e3
+F-14,Ridge,Ridge | alpha=100,F-9,14.258050761278724,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-1,13.266576188100425,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-10,3.4309725944948672,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-11,7.755944014939224,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-12,14.853908225645322,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-15,7.885440981401398,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-7,15.690675525582238,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-9,15.153995283198533,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-1,12.957177690077557,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-10,3.507018912439286,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-11,7.410460065096161,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-12,14.838313490508577,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-15,7.964788580597533,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-7,15.70888058682322,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-9,13.154671394247542,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-1,12.609213640128184,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-10,3.8145407151956165,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-11,7.082000179008424,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-12,17.91278552573133,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-15,7.599412455706725,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-7,15.200129619640311,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-9,11.621911636457181,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-1,13.048181579225998,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-10,3.3673281433626214,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-11,7.240860945642565,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-12,14.851302964466168,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-15,8.030050186665289,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-7,15.679946322616154,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-9,15.047169171639338,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-1,12.865503894418865,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-10,3.5255800644377464,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-11,6.899962464309352,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-12,14.823399084143691,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-15,8.113897176712555,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-7,15.693772470737356,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-9,13.076855388319363,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-1,12.59879226993947,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-10,3.8146030605788317,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-11,6.814674548353849,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-12,17.917073009702424,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-15,7.545935721694671,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-7,14.577115118771655,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-9,11.448251195037408,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-1,13.418358586570886,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-10,3.4975680925228803,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-11,7.7513691752856575,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-12,14.927367361310845,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-15,7.859978519795675,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-7,15.64798653743422,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-9,15.147383581160588,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-1,12.990266400822785,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-10,3.5287035477911215,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-11,7.419764901624316,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-12,14.821492555761123,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-15,8.014564826280862,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-7,15.749604736048155,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-9,13.188234424851677,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-1,12.609213640128184,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-10,3.813673098707334,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-11,7.102817874577037,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-12,17.91304217338878,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-15,7.596851062496486,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-7,15.20807073745495,fb223b181139cfb1b533302e229ee9e3
+F-14,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-9,11.619301998396308,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-1,10.307897390084747,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-10,2.9855037945440417,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-11,6.768986379013104,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-12,16.523353902955325,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-15,7.127495793900044,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-7,13.861077741380837,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-9,9.040638172677289,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-1,9.728103324696251,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-10,2.5394206256419545,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-11,6.6401875103949894,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-12,16.79401189601912,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-15,6.755093195576198,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-7,14.761477438616877,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-9,9.035711984846076,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-1,10.870181224022039,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-10,2.6493434050102644,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-11,7.0680769097196725,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-12,16.529665675816364,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-15,7.5139144578064485,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-7,14.931098829275012,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-9,13.4331263043992,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-1,10.20307939346028,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-10,3.478264868420724,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-11,6.772971237952972,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-12,17.045640305537752,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-15,7.266110176550047,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-7,14.579523819326287,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-9,10.679943169858522,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-1,10.686294654547195,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-10,3.9454339279827413,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-11,6.740936868016892,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-12,16.517006621952415,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-15,8.022945682496793,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-7,15.683003964431808,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-9,10.607526877294086,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-1,11.045142442020286,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-10,3.23278728225709,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-11,7.152505157775906,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-12,16.545107470370276,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-15,8.638576619407724,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-7,15.309378412322806,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-9,11.132502275232115,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-1,11.587648819973888,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-10,3.6848985168722592,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-11,6.559306751894759,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-12,15.528504770744318,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-15,7.227747550186473,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-7,16.916682709106137,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-9,13.035474574609399,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-1,11.601799535301582,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-10,3.587018363898483,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-11,6.695614162350765,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-12,16.01869543174458,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-15,9.319969500485726,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-7,17.577691982707094,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-9,11.688537102861448,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-1,12.191625139849132,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-10,4.344329258793255,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-11,6.889104605837468,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-12,16.966289340635722,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-15,7.885831394615172,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-7,16.161969533925433,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-9,13.956858828618753,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-1,11.794894651817284,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-10,3.792808258009219,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-11,6.6631489388200436,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-12,16.723209080692403,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-15,7.479999286166186,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-7,15.471611130244726,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-9,12.02904553671231,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-1,12.695821041120292,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-10,4.313436271782213,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-11,7.455997896103153,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-12,16.567173836934554,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-15,7.729213494283186,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-7,17.637256687286477,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-9,15.686548929331257,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-1,12.133254507496442,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-10,3.895407786357119,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-11,7.1640729155216905,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-12,16.19342471646651,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-15,8.353846880303355,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-7,17.583766481355962,fb223b181139cfb1b533302e229ee9e3
+F-14,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-9,13.99791406088845,fb223b181139cfb1b533302e229ee9e3
+F-15,Dummy,Dummy,F-1,7.622413597775404,fb223b181139cfb1b533302e229ee9e3
+F-15,Dummy,Dummy,F-10,16.277720780789647,fb223b181139cfb1b533302e229ee9e3
+F-15,Dummy,Dummy,F-11,7.312345354399249,fb223b181139cfb1b533302e229ee9e3
+F-15,Dummy,Dummy,F-12,15.660086453498204,fb223b181139cfb1b533302e229ee9e3
+F-15,Dummy,Dummy,F-14,12.07025357020776,fb223b181139cfb1b533302e229ee9e3
+F-15,Dummy,Dummy,F-7,19.131950438881628,fb223b181139cfb1b533302e229ee9e3
+F-15,Dummy,Dummy,F-9,28.510648391600906,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=0.1,F-1,9.822679920677768,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=0.1,F-10,9.815419280618539,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=0.1,F-11,6.197595734927429,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=0.1,F-12,15.138400429311027,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=0.1,F-14,13.78179466733943,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=0.1,F-7,11.0204494470908,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=0.1,F-9,16.603676739116484,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=1,F-1,9.820940530844638,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=1,F-10,9.882110095582084,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=1,F-11,6.179882086709815,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=1,F-12,15.117193966886388,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=1,F-14,13.702763186072788,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=1,F-7,11.01828730868729,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=1,F-9,16.530465813911853,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=10,F-1,9.75010788900355,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=10,F-10,10.27529692669943,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=10,F-11,6.110754308876766,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=10,F-12,14.912924019071301,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=10,F-14,13.150557224205112,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=10,F-7,11.04171402030555,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=10,F-9,16.101310265845157,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=100,F-1,9.668426171285537,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=100,F-10,10.948014398231235,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=100,F-11,6.153105525922361,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=100,F-12,14.346474142089006,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=100,F-14,11.401127780108178,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=100,F-7,10.958689112537831,fb223b181139cfb1b533302e229ee9e3
+F-15,Ridge,Ridge | alpha=100,F-9,15.852133620371688,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-1,9.520002775511967,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-10,11.478741193383254,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-11,8.295503230909674,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-12,14.946274036432678,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-14,10.323258075842677,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-7,15.053347536487323,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-9,24.222774510436086,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-1,8.974171975141786,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-10,12.160984849456542,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-11,8.065433319437675,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-12,14.579550438894271,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-14,9.935287751791902,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-7,15.131378611112236,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-9,21.437890787063107,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-1,8.327689021575733,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-10,12.461278143259396,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-11,7.994951998928776,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-12,14.733968803065604,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-14,9.487843784797995,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-7,13.784661686523668,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-9,18.345865798486848,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-1,8.309277923296737,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-10,11.707339116712927,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-11,8.181839281239501,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-12,14.595831421512074,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-14,9.27468549104522,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-7,15.201712676302515,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-9,24.29138472804643,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-1,8.279499870632362,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-10,12.177438380199971,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-11,7.8721553081650075,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-12,14.479877050875665,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-14,9.324279328634917,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-7,15.199575269861754,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-9,21.654403190107526,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-1,8.176557996144163,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-10,12.412362788220438,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-11,7.952425500482327,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-12,14.726462488117809,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-14,9.182156122287576,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-7,13.772362561628235,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-9,18.37207430014372,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-1,9.537922457817269,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-10,11.494668092650343,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-11,8.316573160986051,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-12,14.978291049703339,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-14,10.189359319008592,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-7,15.078280737024649,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-9,24.021890603014153,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-1,8.985646101254543,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-10,12.17032952462041,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-11,8.038858307519552,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-12,14.565041158354948,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-14,9.861686014832014,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-7,15.26706436093058,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-9,21.403288867117954,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-1,8.328081166333412,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-10,12.410569609235287,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-11,7.957182668115039,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-12,14.74510966734587,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-14,9.471455891257659,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-7,13.783289337888094,fb223b181139cfb1b533302e229ee9e3
+F-15,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-9,18.338030169208157,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-1,8.77639745308296,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-10,9.740526679218679,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-11,6.2343068756550135,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-12,15.13548028816211,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-14,11.116092478130554,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-7,14.183365684975191,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-9,19.381443099450234,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-1,8.643493185453176,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-10,9.095242262060294,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-11,6.149030416347103,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-12,15.407352100471755,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-14,10.18866943571908,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-7,15.674898788640258,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-9,13.62432216082592,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-1,9.587201608750677,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-10,8.80870151342111,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-11,5.9137380503108075,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-12,14.87641847124853,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-14,11.868633024115171,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-7,15.70289977054668,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-9,20.268318004395105,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-1,9.783439925334447,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-10,10.359756696927125,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-11,6.196832596903514,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-12,14.520045589409508,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-14,10.599811471321923,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-7,16.01070388787362,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-9,13.7225457179691,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-1,9.522285532937708,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-10,9.85716587759748,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-11,6.4063884465830006,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-12,16.315749205897138,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-14,11.544584435339214,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-7,15.598258316719,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-9,15.509022121354556,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-1,9.57757667898861,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-10,9.800828815343209,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-11,6.7514476412167195,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-12,14.357121274304495,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-14,10.924704025386164,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-7,16.337902215534598,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-9,13.456175550794256,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-1,9.783622105043253,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-10,10.018618170486432,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-11,6.442858940742472,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-12,16.623396613619185,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-14,12.523308507482403,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-7,17.07884357078748,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-9,14.770958733371039,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-1,10.104936812809633,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-10,9.593844926286444,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-11,6.767834118174528,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-12,15.32223381749206,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-14,11.758978995721158,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-7,16.39435066729241,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-9,13.778177970473857,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-1,10.061334955343186,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-10,11.304078999980215,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-11,6.373637967972629,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-12,15.071881902209169,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-14,11.11342386936866,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-7,17.15361541894055,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-9,17.403841511903583,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-1,9.935509190179912,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-10,9.186951756070329,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-11,8.07305680292724,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-12,13.872407397442474,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-14,11.715505723981686,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-7,16.04654391613277,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-9,13.833500974906837,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-1,10.521405778283292,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-10,10.218223313113782,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-11,6.611299391347967,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-12,15.189139839034244,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-14,11.809017052076806,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-7,17.67886937312024,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-9,17.205073057258407,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-1,10.381199944631922,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-10,9.518627300098206,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-11,7.7644895996084635,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-12,14.370388129422219,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-14,12.491057802457957,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-7,17.226172561457975,fb223b181139cfb1b533302e229ee9e3
+F-15,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-9,13.785845911213835,fb223b181139cfb1b533302e229ee9e3
+F-7,Dummy,Dummy,F-1,8.172919812432266,fb223b181139cfb1b533302e229ee9e3
+F-7,Dummy,Dummy,F-10,13.19387909970611,fb223b181139cfb1b533302e229ee9e3
+F-7,Dummy,Dummy,F-11,7.043635479820657,fb223b181139cfb1b533302e229ee9e3
+F-7,Dummy,Dummy,F-12,16.69519220829004,fb223b181139cfb1b533302e229ee9e3
+F-7,Dummy,Dummy,F-14,13.403397900749873,fb223b181139cfb1b533302e229ee9e3
+F-7,Dummy,Dummy,F-15,11.859848844592165,fb223b181139cfb1b533302e229ee9e3
+F-7,Dummy,Dummy,F-9,30.890926899177582,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=0.1,F-1,9.72114881524564,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=0.1,F-10,7.820900300734905,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=0.1,F-11,6.1126347932009555,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=0.1,F-12,14.376497422643828,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=0.1,F-14,14.289474320282736,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=0.1,F-15,3.727245633851777,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=0.1,F-9,15.422711585447415,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=1,F-1,9.72458776410389,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=1,F-10,7.848983066264553,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=1,F-11,6.102499313194684,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=1,F-12,14.333383634431666,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=1,F-14,14.265439544869713,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=1,F-15,3.7353145439277764,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=1,F-9,15.164826165403246,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=10,F-1,9.714548548932623,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=10,F-10,8.005556827462689,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=10,F-11,6.108071178657869,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=10,F-12,14.007127482561968,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=10,F-14,14.040064891704072,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=10,F-15,3.7932231908110365,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=10,F-9,14.029953273797666,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=100,F-1,9.813610031617092,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=100,F-10,8.096812937844472,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=100,F-11,6.178111604022757,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=100,F-12,13.527864316298448,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=100,F-14,12.887135377776593,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=100,F-15,3.9394437070818964,fb223b181139cfb1b533302e229ee9e3
+F-7,Ridge,Ridge | alpha=100,F-9,14.26389182491855,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-1,10.582299259539797,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-10,2.8528306804197316,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-11,7.404709016947101,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-12,17.92532867372709,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-14,11.542487285344999,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-15,8.188624012394147,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-9,43.06947900026091,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-1,10.253420301138016,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-10,3.050712645014941,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-11,7.040844188518051,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-12,17.71775014242429,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-14,11.235279393596864,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-15,8.538516744421727,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-9,42.41429600226192,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-1,9.801028999194926,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-10,3.714894840429595,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-11,7.182708457924774,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-12,18.870681412666347,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-14,10.782953297013615,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-15,8.168704464797823,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-9,40.62751253310374,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-1,9.872088224451723,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-10,2.9681750541788916,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-11,7.358789498093751,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-12,17.82631575001491,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-14,10.23215248088073,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-15,8.942237179201497,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-9,42.711364504951796,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-1,9.838212698135012,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-10,3.028488593128678,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-11,7.013169990481606,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-12,17.619956421864345,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-14,10.209710523530362,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-15,9.089276006225736,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-9,42.41233052864044,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-1,9.730659637051215,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-10,3.7149785071719967,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-11,7.140421506899026,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-12,18.91761813316445,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-14,10.06612045475443,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-15,8.515359669935613,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-9,40.615162070545004,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-1,10.554226369329248,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-10,2.952816840180088,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-11,7.507037059936247,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-12,17.876699501887437,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-14,11.493413424189331,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-15,8.258782204595951,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-9,43.08588300401026,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-1,10.215567293084119,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-10,3.0094952791528975,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-11,7.037668531741604,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-12,17.721482857797245,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-14,11.312294806208861,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-15,8.5613304435245,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-9,42.4409332457226,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-1,9.801054227252196,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-10,3.713140584433369,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-11,7.186959058170365,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-12,18.87068809603621,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-14,10.769914555322638,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-15,8.166559333644607,fb223b181139cfb1b533302e229ee9e3
+F-7,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-9,40.62740131065657,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-1,9.022022197380746,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-10,3.289919323469057,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-11,6.388075040437274,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-12,15.081510416716846,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-14,10.236147256710076,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-15,7.0787959099187425,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-9,39.93979123137239,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-1,8.995089922533273,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-10,2.989173755391751,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-11,6.265165876047221,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-12,15.254812349022393,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-14,14.495000021279047,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-15,6.5850331796146495,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-9,36.78396070199239,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-1,9.84846807203362,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-10,4.813338427911223,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-11,6.098483870146573,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-12,15.726281545957615,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-14,11.598984948996563,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-15,7.7898721650634375,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-9,45.27374012224545,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-1,9.597729178093427,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-10,3.757184102435735,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-11,6.48404474525812,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-12,16.073227465768497,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-14,16.736583684472624,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-15,7.003777575032363,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-9,39.20805135222172,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-1,9.368470981116603,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-10,3.269408588695727,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-11,6.891133966599155,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-12,14.868497393965239,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-14,14.42969348965123,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-15,8.389184497893023,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-9,43.22299991877483,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-1,10.101908004971987,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-10,3.216389217126841,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-11,7.082931922247495,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-12,14.682449781786394,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-14,16.936036505248012,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-15,8.880380918748449,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-9,37.4386099682463,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-1,10.0977219903779,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-10,3.8054167045449856,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-11,7.242485548802022,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-12,17.187348946633357,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-14,14.825552239071461,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-15,8.072302791215895,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-9,45.33527720114139,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-1,10.369790079906348,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-10,3.7287929068215053,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-11,7.1311986023021845,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-12,15.06409906477832,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-14,19.5793551641219,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-15,9.139523681158414,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-9,41.31877922445339,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-1,10.124811596019542,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-10,3.59236889070783,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-11,6.972328266795707,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-12,16.978037629060637,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-14,14.376000513310105,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-15,8.258688470265735,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-9,44.081585111802475,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-1,10.020683193872609,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-10,3.997807695988425,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-11,6.554944213885225,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-12,15.338983839455638,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-14,16.888691118748692,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-15,8.348090711419205,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-9,39.10299807235475,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-1,10.345321534029758,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-10,4.3301411155162315,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-11,6.6569426091458475,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-12,16.698734217842503,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-14,13.957206656169955,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-15,7.477571736392446,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-9,45.972492479322916,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-1,10.129775121319517,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-10,4.4428762822075525,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-11,6.951925683617083,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-12,15.881807166501602,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-14,18.158047612022173,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-15,8.550189187931744,fb223b181139cfb1b533302e229ee9e3
+F-7,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-9,41.117771651983475,fb223b181139cfb1b533302e229ee9e3
+F-9,Dummy,Dummy,F-1,8.221350465498286,fb223b181139cfb1b533302e229ee9e3
+F-9,Dummy,Dummy,F-10,13.012650453105385,fb223b181139cfb1b533302e229ee9e3
+F-9,Dummy,Dummy,F-11,7.040957339252859,fb223b181139cfb1b533302e229ee9e3
+F-9,Dummy,Dummy,F-12,16.733024656393866,fb223b181139cfb1b533302e229ee9e3
+F-9,Dummy,Dummy,F-14,13.45666846906653,fb223b181139cfb1b533302e229ee9e3
+F-9,Dummy,Dummy,F-15,11.683909015181236,fb223b181139cfb1b533302e229ee9e3
+F-9,Dummy,Dummy,F-7,21.509555145904088,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=0.1,F-1,9.753078390870725,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=0.1,F-10,9.081221798668885,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=0.1,F-11,6.119615999504516,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=0.1,F-12,14.33009928248318,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=0.1,F-14,13.940678057188274,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=0.1,F-15,4.061083808997273,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=0.1,F-7,12.14717684383672,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=1,F-1,9.765564525522993,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=1,F-10,9.113817412977026,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=1,F-11,6.106788097278079,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=1,F-12,14.342582827111368,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=1,F-14,13.914131541216932,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=1,F-15,4.086425992663662,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=1,F-7,12.079084621450312,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=10,F-1,9.82317922171551,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=10,F-10,9.325902166662855,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=10,F-11,6.10206445196284,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=10,F-12,14.348179543200276,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=10,F-14,13.691795961665429,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=10,F-15,4.269006574658464,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=10,F-7,11.799053075124627,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=100,F-1,10.018263245587768,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=100,F-10,9.551960402326328,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=100,F-11,6.208624382514366,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=100,F-12,14.01134915537869,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=100,F-14,12.723617606534676,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=100,F-15,4.68301226598061,fb223b181139cfb1b533302e229ee9e3
+F-9,Ridge,Ridge | alpha=100,F-7,12.032441231296508,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-1,9.117842629779751,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-10,2.8783298022742687,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-11,7.002592352684795,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-12,17.19097789770231,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-14,11.723333280803322,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-15,8.681368629686697,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=1",F-7,31.253778576507496,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-1,8.54661007938932,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-10,3.0519914058846864,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-11,6.63058757207735,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-12,17.026896021816142,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-14,11.344167800568385,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-15,8.978542919920852,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=5",F-7,31.03466357334227,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-1,8.109326974243174,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-10,3.7247829779457615,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-11,7.00591072579092,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-12,18.327336109653526,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-14,11.15357161956608,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-15,8.670887628326447,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=None, min_samples_leaf=20",F-7,31.009402012446245,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-1,7.76745203539691,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-10,2.974002316486978,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-11,7.1707243901165105,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-12,16.994769472817296,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-14,10.005442212392756,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-15,9.18642035649202,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=1",F-7,30.875663599456104,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-1,7.784860942835393,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-10,3.0630994120823893,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-11,6.861223466125103,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-12,17.061707487011418,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-14,10.258061955703164,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-15,9.310609667512944,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=5",F-7,31.080404765810613,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-1,7.875648215632773,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-10,3.7281261092755638,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-11,7.148249810052228,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-12,18.312681277550876,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-14,10.1700048549422,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-15,8.699812142221994,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=10, min_samples_leaf=20",F-7,31.023481499898203,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-1,9.066267249326796,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-10,2.899265296076497,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-11,7.033112462433454,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-12,17.17318367263301,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-14,11.816981960410509,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-15,8.771827074761523,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=1",F-7,31.202381340572238,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-1,8.545751003227295,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-10,3.063390827261421,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-11,6.686056909818488,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-12,17.005148124019644,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-14,11.315876496873138,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-15,8.987273451302885,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=5",F-7,31.119366804359604,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-1,8.106753692618195,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-10,3.71887523681302,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-11,7.000746710772136,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-12,18.326599747859706,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-14,11.130936589732904,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-15,8.672078195745412,fb223b181139cfb1b533302e229ee9e3
+F-9,Random Forest,"Random Forest | max_depth=20, min_samples_leaf=20",F-7,31.017490865757598,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-1,8.637343886804295,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-10,3.4780917731393974,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-11,6.518939250417843,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-12,14.96450790923119,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-14,8.952474960638526,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-15,7.42771764068773,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=20",F-7,27.576836393342703,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-1,8.452930288763826,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-10,3.4390376336087134,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-11,6.456667277316185,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-12,15.418794437693437,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-14,9.510549312336392,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-15,7.35383451370463,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",F-7,25.149209857440155,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-1,9.59641689442629,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-10,3.347826784535336,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-11,6.265067157036469,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-12,16.387755219458164,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-14,9.340289905057263,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-15,7.39593309774836,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=20",F-7,32.379938813424474,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-1,9.250012665926384,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-10,3.8980411424651797,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-11,6.822340704850128,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-12,15.147379030110159,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-14,10.465375344430019,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-15,7.737697930312012,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=15, learning_rate=0.1, min_child_samples=50",F-7,27.891184066642218,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-1,8.869481808984819,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-10,3.9904541617439593,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-11,7.077125287569836,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-12,15.427700504089565,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-14,9.366399175481662,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-15,9.563413566371556,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=20",F-7,32.069604344414124,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-1,9.30052702334621,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-10,3.5797688219631016,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-11,7.136339117884247,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-12,14.367368168066974,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-14,10.092320266633283,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-15,9.640393079412126,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.03, min_child_samples=50",F-7,26.368701583369,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-1,9.810401872191354,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-10,4.25162938479591,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-11,6.92014241595661,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-12,15.85009894906874,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-14,9.904179611652506,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-15,8.458657664346521,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=20",F-7,32.8983761245737,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-1,9.989390640294095,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-10,3.5512464861172015,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-11,7.031226065569342,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-12,14.422124401425085,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-14,10.361093361042261,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-15,9.342607422668593,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=31, learning_rate=0.1, min_child_samples=50",F-7,30.469842392206733,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-1,9.448748843008987,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-10,4.395083407702522,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-11,7.369192796804066,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-12,16.741073891912688,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-14,10.799719424498976,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-15,9.636504336636808,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=20",F-7,32.2020849997027,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-1,9.639863386279671,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-10,4.003804749653478,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-11,6.915220573034517,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-12,15.317864836600958,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-14,11.5648780767936,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-15,9.176543792389735,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.03, min_child_samples=50",F-7,28.4158124394967,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-1,9.931113688335795,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-10,3.7990035178309896,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-11,7.324963238409289,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-12,17.580120010332458,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-14,11.439870401300194,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-15,8.832222259441568,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=20",F-7,33.66787134840464,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-1,9.922028553457004,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-10,4.623774925648547,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-11,7.116106572174269,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-12,15.583770222770733,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-14,11.270523522813246,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-15,9.280622428421996,fb223b181139cfb1b533302e229ee9e3
+F-9,LightGBM,"LightGBM | num_leaves=63, learning_rate=0.1, min_child_samples=50",F-7,30.315773547653343,fb223b181139cfb1b533302e229ee9e3

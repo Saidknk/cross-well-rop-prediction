@@ -1,0 +1,298 @@
+{
+  "test": "F-4 run 2: final v3 model, held-out well evaluated once",
+  "label": "F-4: held-out well unseen by the final model - never used for training, hyperparameter tuning, model selection or adaptation settings; evaluated once.",
+  "wellbore": "15/9-F-4",
+  "d0": 260.0,
+  "K_m": 150,
+  "method": "linear",
+  "n_rows": 957,
+  "n_early": 133,
+  "n_eval": 824,
+  "zero_shot": {
+    "MAE": 41.66861290576624,
+    "RMSE": 65.98652827401344,
+    "R2": -1.0939833552804346,
+    "WMAPE": 58.54382325456489
+  },
+  "adapted": {
+    "MAE": 37.764081532471145,
+    "RMSE": 58.524348028140714,
+    "R2": -0.6471601797014452,
+    "WMAPE": 53.058010824786145
+  },
+  "early_mean": {
+    "MAE": 32.644282406423834,
+    "RMSE": 46.83480628681124,
+    "R2": -0.05487286919745782,
+    "WMAPE": 45.86476405624033
+  },
+  "adaptation_info": {
+    "n_early": 133,
+    "flag": "",
+    "a": 11.501426495634448,
+    "b": 1.5
+  },
+  "early_mean_value": 60.4932045293233,
+  "linear_params": {
+    "b_before_clip": 1.5508558339558813,
+    "b_after_clip": 1.5,
+    "a": 11.501426495634448
+  },
+  "intervals": [
+    {
+      "interval": "400-500",
+      "n": 82,
+      "zero_shot_MAE": 41.077142839062,
+      "adapted_MAE": 18.08895381359238
+    },
+    {
+      "interval": "500-600",
+      "n": 89,
+      "zero_shot_MAE": 15.57465558389478,
+      "adapted_MAE": 24.33812072516612
+    },
+    {
+      "interval": "600-700",
+      "n": 89,
+      "zero_shot_MAE": 12.226624872175242,
+      "adapted_MAE": 26.378429902496965
+    },
+    {
+      "interval": "700-800",
+      "n": 90,
+      "zero_shot_MAE": 18.64029005096011,
+      "adapted_MAE": 13.777718087519467
+    },
+    {
+      "interval": "800-900",
+      "n": 91,
+      "zero_shot_MAE": 23.161249016990297,
+      "adapted_MAE": 18.034259898233014
+    },
+    {
+      "interval": "900-1000",
+      "n": 79,
+      "zero_shot_MAE": 130.86371027741544,
+      "adapted_MAE": 116.03260169256627
+    },
+    {
+      "interval": "1000-1100",
+      "n": 69,
+      "zero_shot_MAE": 104.93191467332397,
+      "adapted_MAE": 91.93756205805283
+    },
+    {
+      "interval": "1100-1200",
+      "n": 90,
+      "zero_shot_MAE": 11.426320039431516,
+      "adapted_MAE": 18.806669176107775
+    },
+    {
+      "interval": "1200-1300",
+      "n": 91,
+      "zero_shot_MAE": 55.682133357447256,
+      "adapted_MAE": 42.760170211642965
+    },
+    {
+      "interval": "1300-1400",
+      "n": 54,
+      "zero_shot_MAE": 19.129989488404263,
+      "adapted_MAE": 21.21075286548308
+    }
+  ],
+  "coverage": [
+    {
+      "feature": "depth_m",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 35,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 0,
+      "mae_zs_inside": 41.66861290576624,
+      "mae_zs_outside": NaN,
+      "mae_ad_inside": 37.764081532471145,
+      "mae_ad_outside": NaN
+    },
+    {
+      "feature": "wob",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 50,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 50,
+      "mae_zs_inside": 35.76758011858302,
+      "mae_zs_outside": 133.01660045136248,
+      "mae_ad_inside": 32.532179096751626,
+      "mae_ad_outside": 118.75393123740929
+    },
+    {
+      "feature": "rpm",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 9,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 1,
+      "mae_zs_inside": 41.633631847529045,
+      "mae_zs_outside": 70.45802383497626,
+      "mae_ad_inside": 37.74194057193122,
+      "mae_ad_outside": 55.98609205682993
+    },
+    {
+      "feature": "torque",
+      "n_all": 944,
+      "out_minmax_all": 24,
+      "out_p1p99_all": 253,
+      "n_eval": 811,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 189,
+      "mae_zs_inside": 42.15818013809635,
+      "mae_zs_outside": 40.02377061724975,
+      "mae_ad_inside": 37.606281103828884,
+      "mae_ad_outside": 38.294257575793026
+    },
+    {
+      "feature": "spp",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 515,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 382,
+      "mae_zs_inside": 16.220822583149577,
+      "mae_zs_outside": 71.11343835758971,
+      "mae_ad_inside": 18.574105005688196,
+      "mae_ad_outside": 59.96819049801581
+    },
+    {
+      "feature": "flow",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 290,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 254,
+      "mae_zs_inside": 22.703415444137512,
+      "mae_zs_outside": 84.22830799682283,
+      "mae_ad_inside": 21.08540179523146,
+      "mae_ad_outside": 75.1926148010799
+    },
+    {
+      "feature": "mud_density",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 0,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 0,
+      "mae_zs_inside": 41.66861290576624,
+      "mae_zs_outside": NaN,
+      "mae_ad_inside": 37.764081532471145,
+      "mae_ad_outside": NaN
+    },
+    {
+      "feature": "hook_load",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 187,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 77,
+      "mae_zs_inside": 41.691779323576704,
+      "mae_zs_outside": 41.44386856674784,
+      "mae_ad_inside": 39.635472171939945,
+      "mae_ad_outside": 19.609161952169934
+    },
+    {
+      "feature": "inclination",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 0,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 0,
+      "mae_zs_inside": 41.66861290576624,
+      "mae_zs_outside": NaN,
+      "mae_ad_inside": 37.764081532471145,
+      "mae_ad_outside": NaN
+    },
+    {
+      "feature": "wob_x_rpm",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 52,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 52,
+      "mae_zs_inside": 35.45268371951442,
+      "mae_zs_outside": 133.95125390165862,
+      "mae_ad_inside": 32.24679280051793,
+      "mae_ad_outside": 119.67459886069962
+    },
+    {
+      "feature": "rotary_power_kW",
+      "n_all": 944,
+      "out_minmax_all": 24,
+      "out_p1p99_all": 250,
+      "n_eval": 811,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 184,
+      "mae_zs_inside": 41.88360930579988,
+      "mae_zs_outside": 40.92079934043182,
+      "mae_ad_inside": 37.589456634125995,
+      "mae_ad_outside": 38.371472483236886
+    },
+    {
+      "feature": "hydraulic_power_kW",
+      "n_all": 957,
+      "out_minmax_all": 0,
+      "out_p1p99_all": 514,
+      "n_eval": 824,
+      "out_minmax_eval": 0,
+      "out_p1p99_eval": 381,
+      "mae_zs_inside": 16.214387294134657,
+      "mae_zs_outside": 71.26499596600979,
+      "mae_ad_inside": 18.632783730325336,
+      "mae_ad_outside": 60.00860889822073
+    }
+  ],
+  "coverage_any": {
+    "n_eval_inside": 359,
+    "n_eval_outside": 465,
+    "mae_zs_inside": 17.17857660323663,
+    "mae_zs_outside": 60.575974266213834,
+    "mae_ad_inside": 18.097714835724123,
+    "mae_ad_outside": 52.94736248759411,
+    "n_all_outside": 598,
+    "n_all": 957
+  },
+  "context_full_nested": {
+    "zero_shot": 9.48177333234008,
+    "adapted": 12.696453938212201,
+    "early_mean": 11.936268828949249,
+    "n_families": 8
+  },
+  "cap_note": "F-4 ROP values > 200 m/h removed by the G5 cap: 289 of 7191 (4.02 %, CLEANING_REPORT.md)",
+  "model_md5": "a9c052fd8b07fe4d95c3cf3eb8eafc39",
+  "config_md5": "38cdb06ae654cc8fcb7424c94526254b",
+  "dataset_md5": "fb223b181139cfb1b533302e229ee9e3",
+  "spec_md5": "497d97bb242bcaf3e8850869c2d18dda",
+  "v3_spec_md5": "701ab941ad17df9d5c74df976306971f",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0",
+    "joblib": "1.5.3",
+    "lightgbm": "4.6.0"
+  },
+  "run_at": "2026-10-21T21:38:55",
+  "files": {
+    "f4_predictions_v3.csv": "6ccfe380e3c2aad04c7e2299fab5796e",
+    "F4_1_depth_vs_rop_v3.png": "ee7f72d888748bcc06bbf07673f04d02",
+    "F4_1_depth_vs_rop_v3.pdf": "7d0ca1027c2a6f12a928bb620fcd9704"
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" width="380" height="170" role="img" aria-labelledby="calibration_vs_rolling-title calibration_vs_rolling-desc" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
+<title id="calibration_vs_rolling-title">Calibration and rolling recalibration along one well</title>
+<desc id="calibration_vs_rolling-desc">A well with a depth axis. The first 150 m are shaded: calibration is fitted there once. Just above the drill bit, the last 30 m drilled are shaded: rolling recalibration uses them at every metre.</desc>
+<rect width="380" height="170" rx="14" fill="#F0F3F7"/>
+<text x="34" y="16" font-size="12" text-anchor="middle" fill="#52627A">depth</text>
+<path d="M34 24V150" stroke="#8695A8" stroke-width="1.5"/><path d="M29 148L34 157L39 148Z" fill="#8695A8"/>
+<rect x="56" y="24" width="68" height="134" fill="#C9D0D9"/>
+<rect x="56" y="92" width="68" height="5" fill="#E6EAF0"/><rect x="56" y="97" width="68" height="61" fill="#B6C0CC"/>
+<path d="M56 24H124" stroke="#A89F88" stroke-width="1.5"/>
+<rect x="56" y="24" width="68" height="40" fill="#0072B2" opacity="0.25"/>
+<rect x="56" y="100" width="68" height="22" fill="#009E73" opacity="0.3"/>
+<path d="M90 24V120" stroke="#1F3A5F" stroke-width="6" stroke-linecap="round"/>
+<path d="M90 137V156" stroke="#8C96A5" stroke-width="3" stroke-dasharray="4 4"/>
+<g transform="translate(90 127) rotate(0) scale(1.1)"><path d="M-8-6H8L7 2Q0 11-7 2Z" fill="#17233D"/><circle cx="-4" cy="3" r="2.2" fill="#C98A1B"/><circle cx="4" cy="3" r="2.2" fill="#C98A1B"/><circle cx="0" cy="7" r="2.2" fill="#C98A1B"/></g>
+<path d="M132 24h6V64h-6" fill="none" stroke="#0072B2" stroke-width="2.5"/>
+<path d="M132 100h6V122h-6" fill="none" stroke="#009E73" stroke-width="2.5"/>
+<rect x="150" y="33" width="10" height="10" rx="2" fill="#0072B2"/>
+<text x="166" y="43" font-size="13" font-weight="600" fill="#17233D">Calibration: first 150 m</text>
+<text x="166" y="60" font-size="12" fill="#52627A">(once)</text>
+<rect x="150" y="101" width="10" height="10" rx="2" fill="#009E73"/>
+<text x="166" y="111" font-size="13" font-weight="600" fill="#17233D">Rolling: last 30 m drilled</text>
+<text x="166" y="128" font-size="12" fill="#52627A">(every metre)</text>
+</svg>

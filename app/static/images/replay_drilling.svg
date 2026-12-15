@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" width="380" height="170" role="img" aria-labelledby="replay_drilling-title replay_drilling-desc" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
+<title id="replay_drilling-title">Replay: the well is drilled metre by metre</title>
+<desc id="replay_drilling-desc">A rig and its well. Above the drill bit the well is drilled (dark, solid); below it, not drilled yet (light, dashed). An arrow shows that the bit moves down metre by metre.</desc>
+<rect width="380" height="170" rx="14" fill="#F0F3F7"/>
+<rect x="0" y="58" width="380" height="20" fill="#BCD2E5"/>
+<rect x="0" y="78" width="380" height="92" fill="#C9D0D9"/>
+<rect x="0" y="122" width="380" height="5" fill="#E6EAF0"/><rect x="0" y="127" width="380" height="43" fill="#B6C0CC"/>
+<path d="M0 78H380" stroke="#A89F88" stroke-width="1.5"/>
+<rect x="0" y="0" width="380" height="170" rx="14" fill="none" stroke="#F0F3F7" stroke-width="2"/>
+<rect x="62" y="14" width="6" height="66" fill="#52627A"/><rect x="124" y="14" width="6" height="66" fill="#52627A"/>
+<path d="M54 40H138L134 50H58Z" fill="#2F4560"/>
+<path d="M86 40L95 8L104 40M89 28H101M92 18H98" fill="none" stroke="#2F4560" stroke-width="2"/>
+<path d="M95 50V78" stroke="#6E7B8D" stroke-width="2.5"/>
+<path d="M95 78V114" stroke="#1F3A5F" stroke-width="6" stroke-linecap="round"/>
+<path d="M95 132V164" stroke="#8695A8" stroke-width="3" stroke-dasharray="5 5"/>
+<g transform="translate(95 122) rotate(0) scale(1.1)"><path d="M-8-6H8L7 2Q0 11-7 2Z" fill="#17233D"/><circle cx="-4" cy="3" r="2.2" fill="#C98A1B"/><circle cx="4" cy="3" r="2.2" fill="#C98A1B"/><circle cx="0" cy="7" r="2.2" fill="#C98A1B"/></g>
+<path d="M118 112V135" stroke="#C98A1B" stroke-width="3" stroke-linecap="round"/><path d="M113 134L118 141L123 134Z" fill="#C98A1B"/>
+<path d="M104 96H150" stroke="#8695A8" stroke-width="1"/>
+<text x="154" y="100" font-size="14" font-weight="600" fill="#17233D">drilled</text>
+<text x="128" y="127" font-size="14" font-weight="600" fill="#17233D">bit</text>
+<text x="154" y="127" font-size="13" fill="#17233D">moves down metre by metre</text>
+<path d="M100 152H150" stroke="#8695A8" stroke-width="1"/>
+<text x="154" y="156" font-size="14" font-weight="600" fill="#52627A">not drilled yet</text>
+</svg>

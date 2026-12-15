@@ -1,0 +1,2273 @@
+{
+ "note": "Results registry (7 December 2026): every result number shown in the app, the README, the docs and the thesis figures, with its exact source file and key, and its scope (A-E). Each value was read from the frozen files and checked against every file that also prints it (0 differences); 'display' is the rounded form as shown. Derived values (nested-procedure mean / pooled R2, smoothing) were recomputed from results_v3/modelling/outer_predictions.csv.",
+ "scopes": {
+  "A": {
+   "label": "Nested procedure (pre-registered headline, 8 families)",
+   "short": "Nested procedure · 8 unseen families"
+  },
+  "B": {
+   "label": "Deployed LightGBM (same 8 folds)",
+   "short": "Deployed LightGBM · 8 folds"
+  },
+  "C": {
+   "label": "Model comparison (each type fixed in every fold)",
+   "short": "Model comparison · type fixed per fold"
+  },
+  "D": {
+   "label": "Locked test well F-4 (frozen model, evaluated once)",
+   "short": "Locked test well F-4 · evaluated once"
+  },
+  "E": {
+   "label": "Post-freeze extension (uses the measured ROP)",
+   "short": "Post-freeze extension · uses measured ROP"
+  }
+ },
+ "rows": [
+  {
+   "id": "A1",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "macro MAE, model prediction (zero-shot)",
+   "value": 9.48177333234008,
+   "display": "9.48",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "macro.zero_shot (= mean nested_full.csv zero_shot_MAE)",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (Strength, Calibration)",
+    "app: Model & limitations Validation tab Statistical details",
+    "app: Model & limitations Limitations tab",
+    "app: Predict well Calibration card; run report (HTML) calibration note",
+    "app: Home Good to know",
+    "README.md",
+    "thesis_figures Fig09 (line), Fig10 (macro row)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A2",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "macro MAE, calibrated on first 150 m",
+   "value": 12.696453938212201,
+   "display": "12.70",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "macro.adapted",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (Calibration)",
+    "app: Model & limitations Validation tab Statistical details",
+    "app: Model & limitations Limitations tab",
+    "app: Predict well Calibration card; run report (HTML) calibration note",
+    "app: Home Good to know",
+    "README.md",
+    "thesis_figures Fig10 (macro row)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A3",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "macro MAE, simple baseline (early mean)",
+   "value": 11.936268828949249,
+   "display": "11.94",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "macro.early_mean",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (Strength sentence)",
+    "thesis_figures Fig10 (macro row)"
+   ],
+   "note": "Identical for every model type (no model involved); also equals the LightGBM-table baseline (B3)."
+  },
+  {
+   "id": "A4",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "Wilcoxon p, calibrated vs zero-shot (two-sided, n = 8)",
+   "value": 0.109,
+   "display": "0.109",
+   "unit": "",
+   "source": "app/static/validation_snapshot.json",
+   "key": "wilcoxon.p (p_recomputed 0.109375)",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (Calibration)",
+    "app: Model & limitations Validation tab Statistical details",
+    "app: Predict well Calibration card; run report (HTML) calibration note",
+    "README.md"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A5",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "families where calibration helped",
+   "value": 2,
+   "display": "2 of 8",
+   "unit": "families",
+   "source": "app/static/validation_snapshot.json",
+   "key": "calibration_helped.n / .of",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (Calibration)",
+    "app: Model & limitations Validation tab Statistical details",
+    "app: Model & limitations Limitations tab",
+    "app: Predict well Calibration card; run report (HTML) calibration note",
+    "thesis_figures Fig10 (F-1, F-15)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A6",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "mean per-well R², model prediction",
+   "value": -1.0167580098193632,
+   "display": "−1.02",
+   "unit": "",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "mean of zero_shot_R2 over the 8 rows (NESTED_LOWO_REPORT_v3.md macro row: -1.02)",
+   "shown_in": [
+    "app: findings card 'Why the per-well R² is negative', Details",
+    "app: Model & limitations Validation tab R² details",
+    "app: Model & limitations Limitations tab full details",
+    "app: Model & limitations Technical tab glossary",
+    "README.md (Key results)"
+   ],
+   "note": "Thesis checks_main.csv lists it as -1.0168 (info)."
+  },
+  {
+   "id": "A7",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "pooled R², model prediction (all scored depths of 8 families)",
+   "value": 0.3318949930571805,
+   "display": "+0.33",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "is_eval rows of the fold-chosen type (nested_full.csv outer/type), 1 - SSE/SST pooled",
+   "shown_in": [
+    "app: findings card 'Why the per-well R² is negative', Details",
+    "app: Model & limitations Technical tab glossary"
+   ],
+   "note": "Recomputed here; QA_REPORT.md of the thesis figures states -1.02 / +0.33 for the nested procedure."
+  },
+  {
+   "id": "A-F-1-zero-shot",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-1 MAE, zero-shot (type chosen: Ridge)",
+   "value": 9.888894368066746,
+   "display": "9.89",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-1, zero_shot_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-1-calibrated",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-1 MAE, calibrated (type chosen: Ridge)",
+   "value": 8.380916513526534,
+   "display": "8.38",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-1, adapted_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-1-baseline",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-1 MAE, baseline (type chosen: Ridge)",
+   "value": 8.185473339432276,
+   "display": "8.19",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-1, early_mean_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-10-zero-shot",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-10 MAE, zero-shot (type chosen: LightGBM)",
+   "value": 3.967187710229856,
+   "display": "3.97",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-10, zero_shot_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-10-calibrated",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-10 MAE, calibrated (type chosen: LightGBM)",
+   "value": 8.807764484622444,
+   "display": "8.81",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-10, adapted_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-10-baseline",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-10 MAE, baseline (type chosen: LightGBM)",
+   "value": 9.499815274586762,
+   "display": "9.50",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-10, early_mean_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-11-zero-shot",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-11 MAE, zero-shot (type chosen: Ridge)",
+   "value": 6.146740158780603,
+   "display": "6.15",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-11, zero_shot_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-11-calibrated",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-11 MAE, calibrated (type chosen: Ridge)",
+   "value": 17.036455832354157,
+   "display": "17.04",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-11, adapted_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-11-baseline",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-11 MAE, baseline (type chosen: Ridge)",
+   "value": 12.416980292941355,
+   "display": "12.42",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-11, early_mean_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-12-zero-shot",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-12 MAE, zero-shot (type chosen: Ridge)",
+   "value": 14.071334749614822,
+   "display": "14.07",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-12, zero_shot_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-12-calibrated",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-12 MAE, calibrated (type chosen: Ridge)",
+   "value": 15.813772715793515,
+   "display": "15.81",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-12, adapted_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-12-baseline",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-12 MAE, baseline (type chosen: Ridge)",
+   "value": 13.148555571038491,
+   "display": "13.15",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-12, early_mean_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-14-zero-shot",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-14 MAE, zero-shot (type chosen: LightGBM)",
+   "value": 9.83300420292567,
+   "display": "9.83",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-14, zero_shot_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-14-calibrated",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-14 MAE, calibrated (type chosen: LightGBM)",
+   "value": 12.009488113050732,
+   "display": "12.01",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-14, adapted_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-14-baseline",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-14 MAE, baseline (type chosen: LightGBM)",
+   "value": 13.305655407185933,
+   "display": "13.31",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-14, early_mean_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-15-zero-shot",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-15 MAE, zero-shot (type chosen: LightGBM)",
+   "value": 6.781218441742436,
+   "display": "6.78",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-15, zero_shot_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-15-calibrated",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-15 MAE, calibrated (type chosen: LightGBM)",
+   "value": 4.34785160763064,
+   "display": "4.35",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-15, adapted_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-15-baseline",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-15 MAE, baseline (type chosen: LightGBM)",
+   "value": 4.7059341976661,
+   "display": "4.71",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-15, early_mean_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-7-zero-shot",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-7 MAE, zero-shot (type chosen: Ridge)",
+   "value": 11.297924619679318,
+   "display": "11.30",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-7, zero_shot_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-7-calibrated",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-7 MAE, calibrated (type chosen: Ridge)",
+   "value": 19.376317467761456,
+   "display": "19.38",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-7, adapted_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-7-baseline",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-7 MAE, baseline (type chosen: Ridge)",
+   "value": 19.88681675371008,
+   "display": "19.89",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-7, early_mean_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-9-zero-shot",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-9 MAE, zero-shot (type chosen: Ridge)",
+   "value": 13.86788240768118,
+   "display": "13.87",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-9, zero_shot_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-9-calibrated",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-9 MAE, calibrated (type chosen: Ridge)",
+   "value": 15.79906477095814,
+   "display": "15.80",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-9, adapted_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "A-F-9-baseline",
+   "scope": "A",
+   "scope_label": "Nested procedure (pre-registered headline, 8 families)",
+   "what": "F-9 MAE, baseline (type chosen: Ridge)",
+   "value": 14.34091979503299,
+   "display": "14.34",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_full.csv",
+   "key": "outer=F-9, early_mean_MAE",
+   "shown_in": [
+    "thesis_figures Fig10 (per-family bars)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "macro MAE, model prediction (zero-shot)",
+   "value": 9.591619681236411,
+   "display": "9.59",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "lightgbm.macro.zero_shot (= nested_per_type.csv LightGBM)",
+   "shown_in": [
+    "app: Model & limitations Validation tab (main line, Statistical details)",
+    "README.md",
+    "thesis_figures Fig09 (LightGBM bar = C4)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "macro MAE, calibrated",
+   "value": 11.106580268808969,
+   "display": "11.11",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "lightgbm.macro.adapted",
+   "shown_in": [
+    "app: Model & limitations Validation tab (main line, Statistical details)",
+    "README.md"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "macro MAE, baseline (early mean)",
+   "value": 11.936268828949249,
+   "display": "11.94",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "lightgbm.macro.early_mean",
+   "shown_in": [
+    "app: Model & limitations Validation tab (main line)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "Wilcoxon p, calibrated vs zero-shot",
+   "value": 0.3125,
+   "display": "0.31",
+   "unit": "",
+   "source": "app/static/validation_snapshot.json",
+   "key": "lightgbm.wilcoxon.p (0.3125)",
+   "shown_in": [
+    "app: Model & limitations Validation tab Statistical details",
+    "README.md"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "families where calibration helped",
+   "value": 3,
+   "display": "3 of 8 (F-1, F-12, F-15)",
+   "unit": "families",
+   "source": "app/static/validation_snapshot.json",
+   "key": "lightgbm.calibration_helped",
+   "shown_in": [
+    "app: Model & limitations Validation tab (chart labels, main line)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean per-well R², model prediction",
+   "value": -1.0443258074626263,
+   "display": "−1.04",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.zero_shot.R2 (= mean nested_per_type.csv LightGBM zero_shot_R2)",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (Why R² negative)",
+    "app: Model & limitations Validation tab R² details",
+    "app: Model & limitations Limitations tab",
+    "app: Model & limitations Technical tab glossary",
+    "README.md",
+    "thesis_figures Fig13, Fig14 (1 m)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "pooled R², model prediction",
+   "value": 0.33271835551333917,
+   "display": "+0.33",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.zero_shot.R2_pooled",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (Why R² negative)",
+    "app: Model & limitations Validation tab R² details",
+    "app: Model & limitations Limitations tab",
+    "app: Model & limitations Technical tab glossary",
+    "README.md",
+    "thesis_figures Fig13, Fig14 (1 m)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "median per-well R², model prediction",
+   "value": -0.1470405144247594,
+   "display": "-0.15",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.zero_shot.R2_median",
+   "shown_in": [
+    "results_v3 ROLLING_RECALIBRATION_v3.md only"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean per-well R², calibrated",
+   "value": -2.477184551700387,
+   "display": "-2.48",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.calibrated.R2",
+   "shown_in": [
+    "thesis_figures Fig14 (1 m)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B10",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "pooled R², calibrated",
+   "value": 0.17609467062285178,
+   "display": "+0.18",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.calibrated.R2_pooled",
+   "shown_in": [
+    "thesis_figures Fig14 (1 m)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-1-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-1 per-well R², model prediction",
+   "value": -0.3782521230383007,
+   "display": "-0.38",
+   "unit": "",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-1, type=LightGBM, zero_shot_R2",
+   "shown_in": [
+    "thesis_figures Fig13 (bars; F-10 and F-15 labelled)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-1-zero-shot",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-1 MAE, zero-shot",
+   "value": 9.670319883942582,
+   "display": "9.67",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-1, type=LightGBM, zero_shot_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-1-calibrated",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-1 MAE, calibrated",
+   "value": 8.846045784542245,
+   "display": "8.85",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-1, type=LightGBM, adapted_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-1-baseline",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-1 MAE, baseline",
+   "value": 8.185473339432276,
+   "display": "8.19",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-1, type=LightGBM, early_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-10-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-10 per-well R², model prediction",
+   "value": -3.177373397629962,
+   "display": "-3.18",
+   "unit": "",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-10, type=LightGBM, zero_shot_R2",
+   "shown_in": [
+    "thesis_figures Fig13 (bars; F-10 and F-15 labelled)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-10-zero-shot",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-10 MAE, zero-shot",
+   "value": 3.967187710229856,
+   "display": "3.97",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-10, type=LightGBM, zero_shot_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-10-calibrated",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-10 MAE, calibrated",
+   "value": 8.807764484622444,
+   "display": "8.81",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-10, type=LightGBM, adapted_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-10-baseline",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-10 MAE, baseline",
+   "value": 9.499815274586762,
+   "display": "9.50",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-10, type=LightGBM, early_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-11-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-11 per-well R², model prediction",
+   "value": -0.0932625415665693,
+   "display": "-0.09",
+   "unit": "",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-11, type=LightGBM, zero_shot_R2",
+   "shown_in": [
+    "thesis_figures Fig13 (bars; F-10 and F-15 labelled)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-11-zero-shot",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-11 MAE, zero-shot",
+   "value": 6.567293859956027,
+   "display": "6.57",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-11, type=LightGBM, zero_shot_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-11-calibrated",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-11 MAE, calibrated",
+   "value": 10.264391986578897,
+   "display": "10.26",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-11, type=LightGBM, adapted_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-11-baseline",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-11 MAE, baseline",
+   "value": 12.416980292941355,
+   "display": "12.42",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-11, type=LightGBM, early_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-12-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-12 per-well R², model prediction",
+   "value": 0.00327473111367,
+   "display": "+0.00",
+   "unit": "",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-12, type=LightGBM, zero_shot_R2",
+   "shown_in": [
+    "thesis_figures Fig13 (bars; F-10 and F-15 labelled)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-12-zero-shot",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-12 MAE, zero-shot",
+   "value": 14.583519183276628,
+   "display": "14.58",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-12, type=LightGBM, zero_shot_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-12-calibrated",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-12 MAE, calibrated",
+   "value": 13.011271476709668,
+   "display": "13.01",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-12, type=LightGBM, adapted_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-12-baseline",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-12 MAE, baseline",
+   "value": 13.148555571038491,
+   "display": "13.15",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-12, type=LightGBM, early_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-14-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-14 per-well R², model prediction",
+   "value": 0.0929132962989203,
+   "display": "+0.09",
+   "unit": "",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-14, type=LightGBM, zero_shot_R2",
+   "shown_in": [
+    "thesis_figures Fig13 (bars; F-10 and F-15 labelled)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-14-zero-shot",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-14 MAE, zero-shot",
+   "value": 9.83300420292567,
+   "display": "9.83",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-14, type=LightGBM, zero_shot_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-14-calibrated",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-14 MAE, calibrated",
+   "value": 12.009488113050732,
+   "display": "12.01",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-14, type=LightGBM, adapted_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-14-baseline",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-14 MAE, baseline",
+   "value": 13.305655407185933,
+   "display": "13.31",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-14, type=LightGBM, early_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-15-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-15 per-well R², model prediction",
+   "value": -4.50782539602925,
+   "display": "-4.51",
+   "unit": "",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-15, type=LightGBM, zero_shot_R2",
+   "shown_in": [
+    "thesis_figures Fig13 (bars; F-10 and F-15 labelled)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-15-zero-shot",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-15 MAE, zero-shot",
+   "value": 6.781218441742436,
+   "display": "6.78",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-15, type=LightGBM, zero_shot_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-15-calibrated",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-15 MAE, calibrated",
+   "value": 4.34785160763064,
+   "display": "4.35",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-15, type=LightGBM, adapted_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-15-baseline",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-15 MAE, baseline",
+   "value": 4.7059341976661,
+   "display": "4.71",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-15, type=LightGBM, early_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-7-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-7 per-well R², model prediction",
+   "value": -0.1743964825770221,
+   "display": "-0.17",
+   "unit": "",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-7, type=LightGBM, zero_shot_R2",
+   "shown_in": [
+    "thesis_figures Fig13 (bars; F-10 and F-15 labelled)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-7-zero-shot",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-7 MAE, zero-shot",
+   "value": 12.179315480721025,
+   "display": "12.18",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-7, type=LightGBM, zero_shot_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-7-calibrated",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-7 MAE, calibrated",
+   "value": 18.37255220029837,
+   "display": "18.37",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-7, type=LightGBM, adapted_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-7-baseline",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-7 MAE, baseline",
+   "value": 19.88681675371008,
+   "display": "19.89",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-7, type=LightGBM, early_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-9-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-9 per-well R², model prediction",
+   "value": -0.1196845462724967,
+   "display": "-0.12",
+   "unit": "",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-9, type=LightGBM, zero_shot_R2",
+   "shown_in": [
+    "thesis_figures Fig13 (bars; F-10 and F-15 labelled)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-9-zero-shot",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-9 MAE, zero-shot",
+   "value": 13.15109868709706,
+   "display": "13.15",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-9, type=LightGBM, zero_shot_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-9-calibrated",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-9 MAE, calibrated",
+   "value": 13.193276497038756,
+   "display": "13.19",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-9, type=LightGBM, adapted_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-9-baseline",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-9 MAE, baseline",
+   "value": 14.34091979503299,
+   "display": "14.34",
+   "unit": "m/h",
+   "source": "results_v3/modelling/nested_per_type.csv",
+   "key": "outer=F-9, type=LightGBM, early_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab per-family chart (hover)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-F-1-means",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-1 mean actual / mean predicted / SD actual (scored depths)",
+   "value": [
+    28.46106545426637,
+    25.012619010453452,
+    9.857171231834576
+   ],
+   "display": "28.46 / 25.01 / 9.86",
+   "unit": "m/h",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "outer=F-1, type=LightGBM, is_eval",
+   "shown_in": [
+    "thesis_figures Fig13 panel (b)"
+   ],
+   "note": "SD = sample SD (ddof=1), as the figure computes it."
+  },
+  {
+   "id": "B-F-10-means",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-10 mean actual / mean predicted / SD actual (scored depths)",
+   "value": [
+    16.118090188099806,
+    18.538867265101075,
+    2.219601908929802
+   ],
+   "display": "16.12 / 18.54 / 2.22",
+   "unit": "m/h",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "outer=F-10, type=LightGBM, is_eval",
+   "shown_in": [
+    "thesis_figures Fig13 panel (b)"
+   ],
+   "note": "SD = sample SD (ddof=1), as the figure computes it."
+  },
+  {
+   "id": "B-F-11-means",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-11 mean actual / mean predicted / SD actual (scored depths)",
+   "value": [
+    26.83522043059827,
+    27.286104725676207,
+    8.33593932784597
+   ],
+   "display": "26.84 / 27.29 / 8.34",
+   "unit": "m/h",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "outer=F-11, type=LightGBM, is_eval",
+   "shown_in": [
+    "thesis_figures Fig13 panel (b)"
+   ],
+   "note": "SD = sample SD (ddof=1), as the figure computes it."
+  },
+  {
+   "id": "B-F-12-means",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-12 mean actual / mean predicted / SD actual (scored depths)",
+   "value": [
+    34.3738475364486,
+    30.705824566789467,
+    16.20800833200731
+   ],
+   "display": "34.37 / 30.71 / 16.21",
+   "unit": "m/h",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "outer=F-12, type=LightGBM, is_eval",
+   "shown_in": [
+    "thesis_figures Fig13 panel (b)"
+   ],
+   "note": "SD = sample SD (ddof=1), as the figure computes it."
+  },
+  {
+   "id": "B-F-14-means",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-14 mean actual / mean predicted / SD actual (scored depths)",
+   "value": [
+    34.926118826216275,
+    31.308732210666786,
+    12.158329969594469
+   ],
+   "display": "34.93 / 31.31 / 12.16",
+   "unit": "m/h",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "outer=F-14, type=LightGBM, is_eval",
+   "shown_in": [
+    "thesis_figures Fig13 panel (b)"
+   ],
+   "note": "SD = sample SD (ddof=1), as the figure computes it."
+  },
+  {
+   "id": "B-F-15-means",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-15 mean actual / mean predicted / SD actual (scored depths)",
+   "value": [
+    17.339185038570346,
+    22.796517795848,
+    3.89235588515317
+   ],
+   "display": "17.34 / 22.80 / 3.89",
+   "unit": "m/h",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "outer=F-15, type=LightGBM, is_eval",
+   "shown_in": [
+    "thesis_figures Fig13 panel (b)"
+   ],
+   "note": "SD = sample SD (ddof=1), as the figure computes it."
+  },
+  {
+   "id": "B-F-7-means",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-7 mean actual / mean predicted / SD actual (scored depths)",
+   "value": [
+    46.411517286000006,
+    41.906057002079066,
+    14.444878970572306
+   ],
+   "display": "46.41 / 41.91 / 14.44",
+   "unit": "m/h",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "outer=F-7, type=LightGBM, is_eval",
+   "shown_in": [
+    "thesis_figures Fig13 panel (b)"
+   ],
+   "note": "SD = sample SD (ddof=1), as the figure computes it."
+  },
+  {
+   "id": "B-F-9-means",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "F-9 mean actual / mean predicted / SD actual (scored depths)",
+   "value": [
+    56.422532476316874,
+    45.38657592789935,
+    14.793426071413448
+   ],
+   "display": "56.42 / 45.39 / 14.79",
+   "unit": "m/h",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "outer=F-9, type=LightGBM, is_eval",
+   "shown_in": [
+    "thesis_figures Fig13 panel (b)"
+   ],
+   "note": "SD = sample SD (ddof=1), as the figure computes it."
+  },
+  {
+   "id": "B-smooth-1m-zs-r",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 1 m, zero-shot: mean within-well r",
+   "value": 0.3141037520973323,
+   "display": "0.31",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 1 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-1m-zs-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 1 m, zero-shot: mean per-well R²",
+   "value": -1.0443258074626263,
+   "display": "-1.04",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 1 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-1m-zs-pooled",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 1 m, zero-shot: pooled R²",
+   "value": 0.33271835551333917,
+   "display": "0.33",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 1 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-1m-ad-r",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 1 m, calibrated: mean within-well r",
+   "value": 0.3620310834047203,
+   "display": "0.36",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 1 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-1m-ad-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 1 m, calibrated: mean per-well R²",
+   "value": -2.477184551700387,
+   "display": "-2.48",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 1 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-1m-ad-pooled",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 1 m, calibrated: pooled R²",
+   "value": 0.17609467062285178,
+   "display": "0.18",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 1 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-10m-zs-r",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 10 m, zero-shot: mean within-well r",
+   "value": 0.338315952789974,
+   "display": "0.34",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 10 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-10m-zs-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 10 m, zero-shot: mean per-well R²",
+   "value": -1.8716076280294862,
+   "display": "-1.87",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 10 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-10m-zs-pooled",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 10 m, zero-shot: pooled R²",
+   "value": 0.3864531219248216,
+   "display": "0.39",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 10 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-10m-ad-r",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 10 m, calibrated: mean within-well r",
+   "value": 0.4023245727448806,
+   "display": "0.40",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 10 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-10m-ad-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 10 m, calibrated: mean per-well R²",
+   "value": -4.743990514370051,
+   "display": "-4.74",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 10 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-10m-ad-pooled",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 10 m, calibrated: pooled R²",
+   "value": 0.2108932394886096,
+   "display": "0.21",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 10 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-30m-zs-r",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 30 m, zero-shot: mean within-well r",
+   "value": 0.3558296205804846,
+   "display": "0.36",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 30 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-30m-zs-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 30 m, zero-shot: mean per-well R²",
+   "value": -3.20153674014614,
+   "display": "-3.20",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 30 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-30m-zs-pooled",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 30 m, zero-shot: pooled R²",
+   "value": 0.41492967274671977,
+   "display": "0.41",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 30 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-30m-ad-r",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 30 m, calibrated: mean within-well r",
+   "value": 0.4276863138743786,
+   "display": "0.43",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 30 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-30m-ad-R2",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 30 m, calibrated: mean per-well R²",
+   "value": -8.420838522872115,
+   "display": "-8.42",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 30 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-smooth-30m-ad-pooled",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "smoothing 30 m, calibrated: pooled R²",
+   "value": 0.22602147596147715,
+   "display": "0.23",
+   "unit": "",
+   "source": "results_v3/modelling/outer_predictions.csv",
+   "key": "type=LightGBM, is_eval, non-overlapping 30 m bins per wellbore (>= 50 % filled), recomputed by the registry builder; = thesis_figures/03_source/inputs/smoothing_summary.csv (set B_LightGBM)",
+   "shown_in": [
+    "thesis_figures Fig14",
+    "README (summary: 'averaged over 10-30 m', no numbers)",
+    "app: Validation R² details (sentence, no numbers)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "B-shap-depth_m",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, depth_m",
+   "value": 2.543924941374266,
+   "display": "2.54",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.depth_m",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-wob",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, wob",
+   "value": 0.75666123025832,
+   "display": "0.76",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.wob",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-rpm",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, rpm",
+   "value": 2.016956123955646,
+   "display": "2.02",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.rpm",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-torque",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, torque",
+   "value": 1.7026772762672455,
+   "display": "1.70",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.torque",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-spp",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, spp",
+   "value": 0.4908604888850716,
+   "display": "0.49",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.spp",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-flow",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, flow",
+   "value": 0.7794307100827798,
+   "display": "0.78",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.flow",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-mud_density",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, mud_density",
+   "value": 1.2829942908404457,
+   "display": "1.28",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.mud_density",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-hook_load",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, hook_load",
+   "value": 1.8257008261519367,
+   "display": "1.83",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.hook_load",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-inclination",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, inclination",
+   "value": 4.926314177502741,
+   "display": "4.93",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.inclination",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-wob_x_rpm",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, wob_x_rpm",
+   "value": 0.9009874328867685,
+   "display": "0.90",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.wob_x_rpm",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-rotary_power_kW",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, rotary_power_kW",
+   "value": 1.2515717338372288,
+   "display": "1.25",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.rotary_power_kW",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "B-shap-hydraulic_power_kW",
+   "scope": "B",
+   "scope_label": "Deployed LightGBM (same 8 folds)",
+   "what": "mean |TreeSHAP| contribution, hydraulic_power_kW",
+   "value": 0.3779812183177933,
+   "display": "0.38",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "contributions.mean_abs.hydraulic_power_kW",
+   "shown_in": [
+    "app: Model & limitations Inputs tab (bars)"
+   ],
+   "note": "Frozen final LightGBM (results_v3/package/final_model.joblib, trained on all 8 families), over its 8979 training rows; NOT fold-wise. Same deployed model type, but not the 8-fold validation."
+  },
+  {
+   "id": "C-Dummy",
+   "scope": "C",
+   "scope_label": "Model comparison (each type fixed in every fold)",
+   "what": "macro MAE, model prediction, Dummy (always predicting the training mean)",
+   "value": 15.175401547267262,
+   "display": "15.18",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "per_type.Dummy (= mean nested_per_type.csv type=Dummy zero_shot_MAE)",
+   "shown_in": [
+    "app: Model & limitations Validation tab Statistical details",
+    "thesis_figures Fig09",
+    "app: Home + Model & limitations Overview findings cards (Strength sentence)",
+    "README.md"
+   ],
+   "note": ""
+  },
+  {
+   "id": "C-LightGBM",
+   "scope": "C",
+   "scope_label": "Model comparison (each type fixed in every fold)",
+   "what": "macro MAE, model prediction, LightGBM",
+   "value": 9.591619681236411,
+   "display": "9.59",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "per_type.LightGBM (= mean nested_per_type.csv type=LightGBM zero_shot_MAE)",
+   "shown_in": [
+    "app: Model & limitations Validation tab Statistical details",
+    "thesis_figures Fig09",
+    "README.md"
+   ],
+   "note": ""
+  },
+  {
+   "id": "C-Random Forest",
+   "scope": "C",
+   "scope_label": "Model comparison (each type fixed in every fold)",
+   "what": "macro MAE, model prediction, Random Forest",
+   "value": 12.529791125050757,
+   "display": "12.53",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "per_type.Random Forest (= mean nested_per_type.csv type=Random Forest zero_shot_MAE)",
+   "shown_in": [
+    "app: Model & limitations Validation tab Statistical details",
+    "thesis_figures Fig09"
+   ],
+   "note": ""
+  },
+  {
+   "id": "C-Ridge",
+   "scope": "C",
+   "scope_label": "Model comparison (each type fixed in every fold)",
+   "what": "macro MAE, model prediction, Ridge",
+   "value": 9.760103229592133,
+   "display": "9.76",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "per_type.Ridge (= mean nested_per_type.csv type=Ridge zero_shot_MAE)",
+   "shown_in": [
+    "app: Model & limitations Validation tab Statistical details",
+    "thesis_figures Fig09"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-zero_shot",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 MAE, model prediction",
+   "value": 41.66861290576624,
+   "display": "41.67",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.zero_shot (= f4_locked_test_v3.json)",
+   "shown_in": [
+    "app: Model & limitations Validation tab F-4 card",
+    "app: Predict well (F-4 demo, computed live)",
+    "README.md",
+    "thesis_figures Fig11 (a)",
+    "app: Home + Model & limitations Overview findings cards (Limitation)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-adapted",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 MAE, calibrated",
+   "value": 37.764081532471145,
+   "display": "37.76",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.adapted (= f4_locked_test_v3.json)",
+   "shown_in": [
+    "app: Model & limitations Validation tab F-4 card",
+    "app: Predict well (F-4 demo, computed live)",
+    "README.md",
+    "thesis_figures Fig11 (a)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-early_mean",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 MAE, baseline",
+   "value": 32.644282406423834,
+   "display": "32.64",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.early_mean (= f4_locked_test_v3.json)",
+   "shown_in": [
+    "app: Model & limitations Validation tab F-4 card",
+    "app: Predict well (F-4 demo, computed live)",
+    "README.md",
+    "thesis_figures Fig11 (a)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-n",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 scored depths",
+   "value": 824,
+   "display": "824",
+   "unit": "depths",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.n_eval",
+   "shown_in": [
+    "app: Model & limitations Validation tab F-4 card",
+    "thesis_figures Fig11"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-in",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 MAE where all inputs inside the typical range",
+   "value": 17.17857660323663,
+   "display": "17.18",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.inside.mae (n = 359)",
+   "shown_in": [
+    "app: Model & limitations Validation tab reliability card",
+    "README.md",
+    "thesis_figures Fig12"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-out",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 MAE where at least one input outside",
+   "value": 60.575974266213834,
+   "display": "60.58",
+   "unit": "m/h",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.outside.mae (n = 465)",
+   "shown_in": [
+    "app: Model & limitations Validation tab reliability card",
+    "README.md",
+    "thesis_figures Fig12"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-ratio",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "outside / inside error ratio",
+   "value": 3.526251078031731,
+   "display": "3.5×",
+   "unit": "",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.outside.mae / f4.inside.mae",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (Limitation)",
+    "app: Model & limitations Validation tab reliability card",
+    "thesis_figures Fig12"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-a",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 calibration a",
+   "value": 11.501426495634448,
+   "display": "11.501",
+   "unit": "",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.a",
+   "shown_in": [
+    "app: Model & limitations Validation tab F-4 Details"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-b",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 calibration b",
+   "value": 1.5,
+   "display": "1.500",
+   "unit": "",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.b",
+   "shown_in": [
+    "app: Model & limitations Validation tab F-4 Details"
+   ],
+   "note": ""
+  },
+  {
+   "id": "D-b_fitted",
+   "scope": "D",
+   "scope_label": "Locked test well F-4 (frozen model, evaluated once)",
+   "what": "F-4 calibration b_fitted",
+   "value": 1.5508558339558813,
+   "display": "1.551",
+   "unit": "",
+   "source": "app/static/validation_snapshot.json",
+   "key": "f4.b_fitted",
+   "shown_in": [
+    "app: Model & limitations Validation tab F-4 Details"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-rolling-MAE",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "macro MAE, rolling recalibration",
+   "value": 5.18193419043493,
+   "display": "5.18",
+   "unit": "m/h",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.rolling.MAE",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (While drilling)",
+    "app: Model & limitations Validation tab rolling details",
+    "app: Model & limitations Limitations tab",
+    "app: Model & limitations Technical tab glossary",
+    "app: texts.ROLLING_HONEST (Predict well, Replay)",
+    "README.md",
+    "thesis_figures Fig15"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-rolling-R2",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "mean per-well R², rolling recalibration",
+   "value": 0.3974190516898821,
+   "display": "+0.40",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.rolling.R2",
+   "shown_in": [
+    "app: Model & limitations Validation tab rolling details",
+    "app: Model & limitations Technical tab glossary",
+    "README.md",
+    "thesis_figures Fig15"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-trailing_mean-MAE",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "macro MAE, trailing mean of measured ROP (no model)",
+   "value": 5.129403476167699,
+   "display": "5.13",
+   "unit": "m/h",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.trailing_mean.MAE",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (While drilling)",
+    "app: Model & limitations Validation tab rolling details",
+    "app: Model & limitations Limitations tab",
+    "app: Model & limitations Technical tab glossary",
+    "app: texts.ROLLING_HONEST (Predict well, Replay)",
+    "README.md",
+    "thesis_figures Fig15"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-trailing_mean-R2",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "mean per-well R², trailing mean of measured ROP (no model)",
+   "value": 0.4016889752053636,
+   "display": "+0.40",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "macro.trailing_mean.R2",
+   "shown_in": [
+    "app: Model & limitations Validation tab rolling details",
+    "app: Model & limitations Technical tab glossary",
+    "README.md",
+    "thesis_figures Fig15"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-p-MAE",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "Wilcoxon p, rolling vs trailing mean (MAE, G = 0)",
+   "value": 0.640625,
+   "display": "0.64",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "wilcoxon_rolling_vs_trailing_mean.G=0.MAE.p",
+   "shown_in": [
+    "app: Home + Model & limitations Overview findings cards (While drilling)",
+    "app: Model & limitations Validation tab rolling details",
+    "app: Model & limitations Limitations tab",
+    "app: Model & limitations Technical tab glossary",
+    "README.md",
+    "thesis_figures Fig15"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-p-R2",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "Wilcoxon p, rolling vs trailing mean (R², G = 0)",
+   "value": 0.84375,
+   "display": "0.84",
+   "unit": "",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "wilcoxon_rolling_vs_trailing_mean.G=0.R2.p",
+   "shown_in": [
+    "thesis_figures Fig15"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-better",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "families where rolling beats the trailing mean (MAE)",
+   "value": 3,
+   "display": "3 of 8",
+   "unit": "families",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "...G=0.MAE.n_rolling_better",
+   "shown_in": [
+    "app: Model & limitations Validation tab rolling details",
+    "app: Model & limitations Technical tab glossary",
+    "README.md"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-lowo-30",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "rolling recalibration, final LOWO macro MAE, window 30 m",
+   "value": 5.186052363163879,
+   "display": "5.19",
+   "unit": "m/h",
+   "source": "results_v3/package/rolling_config.json",
+   "key": "final_lowo_macro_MAE.30",
+   "shown_in": [
+    "app: Predict well rolling card, More detail"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-lowo-60",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "rolling recalibration, final LOWO macro MAE, window 60 m",
+   "value": 5.945139166803523,
+   "display": "5.95",
+   "unit": "m/h",
+   "source": "results_v3/package/rolling_config.json",
+   "key": "final_lowo_macro_MAE.60",
+   "shown_in": [
+    "app: Predict well rolling card, More detail"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-lowo-100",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "rolling recalibration, final LOWO macro MAE, window 100 m",
+   "value": 6.561659601613766,
+   "display": "6.56",
+   "unit": "m/h",
+   "source": "results_v3/package/rolling_config.json",
+   "key": "final_lowo_macro_MAE.100",
+   "shown_in": [
+    "app: Predict well rolling card, More detail"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-lowo-150",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "rolling recalibration, final LOWO macro MAE, window 150 m",
+   "value": 7.0962802936865215,
+   "display": "7.10",
+   "unit": "m/h",
+   "source": "results_v3/package/rolling_config.json",
+   "key": "final_lowo_macro_MAE.150",
+   "shown_in": [
+    "app: Predict well rolling card, More detail"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-W",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "rolling window",
+   "value": 30,
+   "display": "30 m",
+   "unit": "m",
+   "source": "results_v3/package/rolling_config.json",
+   "key": "window_m",
+   "shown_in": [
+    "app: everywhere the rolling recalibration is named",
+    "README.md"
+   ],
+   "note": ""
+  },
+  {
+   "id": "E-F4-rolling_MAE",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "F-4 MAE, rolling recalibration (after the locked test, same 824 depths)",
+   "value": 22.21333890397113,
+   "display": "22.21",
+   "unit": "m/h",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "f4.rolling_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab rolling details",
+    "README.md",
+    "thesis_figures Fig11 (b)"
+   ],
+   "note": "F-4 values but NOT part of the locked test (scope E, not D)."
+  },
+  {
+   "id": "E-F4-trailing_mean_MAE",
+   "scope": "E",
+   "scope_label": "Post-freeze extension (uses the measured ROP)",
+   "what": "F-4 MAE, trailing mean (after the locked test, same 824 depths)",
+   "value": 23.36059942587426,
+   "display": "23.36",
+   "unit": "m/h",
+   "source": "results_v3/modelling/rolling/rolling_summary.json",
+   "key": "f4.trailing_mean_MAE",
+   "shown_in": [
+    "app: Model & limitations Validation tab rolling details",
+    "README.md",
+    "thesis_figures Fig11 (b)"
+   ],
+   "note": "F-4 values but NOT part of the locked test (scope E, not D)."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "model_type": "LightGBM",
+  "hyperparameters": {
+    "num_leaves": 15,
+    "learning_rate": 0.03,
+    "min_child_samples": 50
+  },
+  "config_id": "LightGBM | num_leaves=15, learning_rate=0.03, min_child_samples=50",
+  "model_file": "final_model.joblib",
+  "model_md5": "a9c052fd8b07fe4d95c3cf3eb8eafc39",
+  "features": [
+    "depth_m",
+    "wob",
+    "rpm",
+    "torque",
+    "spp",
+    "flow",
+    "mud_density",
+    "hook_load",
+    "inclination",
+    "wob_x_rpm",
+    "rotary_power_kW",
+    "hydraulic_power_kW"
+  ],
+  "target": "rop",
+  "target_unit": "m/h",
+  "adaptation": {
+    "method": "linear",
+    "K_m": 150,
+    "early_segment": "rows of the well with depth_m < d0 + K_m, d0 = the well's first depth_m",
+    "apply_to": "rows after the early segment",
+    "bias_formula": "adapted = p + mean_early(y - p)",
+    "linear_formula": "b = cov_early(p, y) / var_early(p) (population), clipped to [0.5, 1.5]; a = mean_early(y) - b * mean_early(p); adapted = a + b * p",
+    "b_clip": [
+      0.5,
+      1.5
+    ],
+    "min_early_rows_for_adaptation": 5,
+    "min_early_rows_for_slope": 10,
+    "fallback": "n_early < 5: no adaptation (zero-shot); linear with n_early < 10 or var = 0: b = 1"
+  },
+  "selection": {
+    "rule": "MODELLING_SPEC.md section 7",
+    "T_star_from": "nested_per_type.csv",
+    "h_star_from": "final_lowo_scores.csv",
+    "adaptation_from": "final_adaptation_grid.csv"
+  },
+  "trained_on_families": [
+    "F-1",
+    "F-10",
+    "F-11",
+    "F-12",
+    "F-14",
+    "F-15",
+    "F-7",
+    "F-9"
+  ],
+  "trained_rows": 8979,
+  "locked_test_family": "F-4 (not used)",
+  "seed": 42,
+  "single_threaded": true,
+  "dataset_md5": "fb223b181139cfb1b533302e229ee9e3",
+  "spec_md5": "497d97bb242bcaf3e8850869c2d18dda",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0",
+    "joblib": "1.5.3",
+    "lightgbm": "4.6.0"
+  },
+  "frozen_on": "2026-10-21"
+}

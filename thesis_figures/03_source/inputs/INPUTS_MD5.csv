@@ -1,0 +1,8 @@
+file,md5,origin (original project, relative)
+volve_17_5_clean_base.csv,88caa60ae917e94fce75f38676c10c77,data_v3/base/clean/volve_17_5_clean_base.csv
+EDA_REPORT.md,0ccc7d5f8dc786616d86af066164224a,data_v3/base/EDA_REPORT.md
+EDA_REPORT_v3.md,2a3ba5e890bed0a66e576ade56a3c31a,data_v3/EDA_REPORT_v3.md
+CLEANING_REPORT.md,694ccf7e9276ad2fc6a4608856522d7c,data_v3/base/CLEANING_REPORT.md
+FIGURE_LIST.md,8733774996f3da2f45510c62baaa2433,results_v3/eda/FIGURE_LIST.md
+c4_shift_out_of_range.csv,36ff703221de90093f437746b30b82ad,analysis/diagnostics/tables/c4_shift_out_of_range.csv
+smoothing_summary.csv,35a68f6e2c755c26c87536d0dd4db522,analysis/smoothing/results/summary.csv

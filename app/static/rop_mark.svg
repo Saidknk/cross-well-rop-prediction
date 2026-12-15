@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Cross-well ROP">
+  <rect width="32" height="32" rx="8" fill="#17233D"/>
+  <path d="M11 6v15" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M7.5 20.5h7L11 27z" fill="#FFFFFF"/>
+  <path d="M21 6c-3 2.2 3 4.4 0 6.6s3 4.4 0 6.6 2.2 3.4 0 6" fill="none" stroke="#B5501D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

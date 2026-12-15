@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" width="380" height="170" role="img" aria-labelledby="single_point_bit-title single_point_bit-desc" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
+<title id="single_point_bit-title">One depth: the drilling settings at the bit</title>
+<desc id="single_point_bit-desc">A drill bit at one depth. Arrows show the main inputs: weight on bit pushing down, the rotation (RPM) and the drilling fluid flowing down the pipe and up past the bit. They give one ROP estimate.</desc>
+<rect width="380" height="170" rx="14" fill="#F0F3F7"/>
+<rect x="14" y="12" width="276" height="146" rx="10" fill="#C9D0D9"/>
+<rect x="14" y="96" width="276" height="5" fill="#E6EAF0"/>
+<rect x="132" y="12" width="36" height="116" fill="#E6EAF0"/>
+<rect x="146" y="12" width="8" height="100" fill="#52627A"/>
+<g transform="translate(150 117) rotate(0) scale(1.6)"><path d="M-8-6H8L7 2Q0 11-7 2Z" fill="#17233D"/><circle cx="-4" cy="3" r="2.2" fill="#C98A1B"/><circle cx="4" cy="3" r="2.2" fill="#C98A1B"/><circle cx="0" cy="7" r="2.2" fill="#C98A1B"/></g>
+<path d="M22 132H282" stroke="#17233D" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="24" y="150" font-size="12" font-weight="600" fill="#17233D">one depth</text>
+<path d="M116 26V71" stroke="#332288" stroke-width="4" stroke-linecap="round"/><path d="M109 70L116 79L123 70Z" fill="#332288"/>
+<text x="108" y="56" font-size="13" font-weight="600" text-anchor="end" fill="#332288">WOB</text>
+<path d="M136 46A14 6 0 1 0 164 46" fill="none" stroke="#44AA99" stroke-width="3" stroke-linecap="round"/>
+<path d="M159 40L166 46L158 51Z" fill="#44AA99"/>
+<text x="176" y="50" font-size="13" font-weight="600" fill="#338073">RPM</text>
+<path d="M150 60V91" stroke="#3E9FD0" stroke-width="2.5" stroke-linecap="round"/><path d="M145 90L150 97L155 90Z" fill="#3E9FD0"/>
+<path d="M136 124Q124 116 128 94" fill="none" stroke="#3E9FD0" stroke-width="2.5" stroke-linecap="round"/><path d="M123 98L128 89L133 98Z" fill="#3E9FD0"/>
+<path d="M164 124Q176 116 172 94" fill="none" stroke="#3E9FD0" stroke-width="2.5" stroke-linecap="round"/><path d="M167 98L172 89L177 98Z" fill="#3E9FD0"/>
+<text x="182" y="100" font-size="13" font-weight="600" fill="#287CA6">flow</text>
+<path d="M232 76H296" stroke="#1F3A5F" stroke-width="2.5"/><path d="M294 70L304 76L294 82Z" fill="#1F3A5F"/>
+<rect x="306" y="52" width="62" height="48" rx="10" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="2"/>
+<text x="337" y="74" font-size="14" font-weight="600" text-anchor="middle" fill="#17233D">ROP</text>
+<text x="337" y="90" font-size="11" text-anchor="middle" fill="#52627A">estimate</text>
+</svg>

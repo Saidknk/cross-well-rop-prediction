@@ -1,0 +1,14 @@
+NOTICE
+
+Data
+This project uses data from the Equinor Volve Data Village, released for research by Equinor and the former Volve licence partners (ExxonMobil E&P Norway AS and Bayerngas Norge AS).
+The Volve data are provided "as is" and may contain errors and omissions. Equinor and the former Volve licence partners give no warranties, expressed or implied, about the content or relevance of the data. The data set shall not be resold.
+The raw Volve files are not included in this copy. The processed dataset in data_v3/ is derived from them.
+Source: https://www.equinor.com/energy/volve-data-sharing
+
+Code and documents
+Copyright (c) 2026 Saeid Abdulbasit Saeid Jummah.
+Written as a final-year project at Asia Pacific University of Technology and Innovation and shared for academic assessment.
+
+Third-party software
+The app uses open-source Python libraries listed in requirements.txt, each under its own licence. The IBM Plex fonts in app/static/fonts are included under the SIL Open Font License (see the licence files in that folder).

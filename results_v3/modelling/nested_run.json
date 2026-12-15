@@ -1,0 +1,48 @@
+{
+  "dataset_md5": "fb223b181139cfb1b533302e229ee9e3",
+  "spec_md5": "497d97bb242bcaf3e8850869c2d18dda",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0",
+    "joblib": "1.5.3",
+    "lightgbm": "4.6.0"
+  },
+  "spec_versions": {
+    "python": "3.13.7",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0",
+    "joblib": "1.5.3",
+    "lightgbm": "4.6.0"
+  },
+  "runtime_s": 6338.936144351959,
+  "timing": {
+    "per_fit_s": {
+      "Dummy": 0.49162490002345294,
+      "Ridge": 0.024669600010383874,
+      "Random Forest": 20.397301499993773,
+      "LightGBM": 0.37993749999441206
+    },
+    "estimate_min": 113.28376899163608,
+    "pairs_left": 28
+  },
+  "reproducibility": {
+    "fold": "F-1",
+    "identical": true,
+    "seconds": 953.1985461711884,
+    "n_arrays": 186
+  },
+  "written": "2026-10-21T20:11:07",
+  "files": {
+    "nested_inner_scores.csv": "f4db257de9a7215fa3a591b6051bb2c6",
+    "nested_inner_adaptation.csv": "b8445a865cfe755c41bcfd4fb1a74ba2",
+    "nested_per_type.csv": "8ea6e233305cee94aa3163515b52afeb",
+    "nested_full.csv": "08830fcaba09b2bfd8fb8ac0f192afb0",
+    "nested_outer_adaptation_grid.csv": "4698bdf9904bf14f954cdefb9529f7fe",
+    "outer_predictions.csv": "89954a1a14a31a544ff2b50bf2b17b11"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "note": "Expected MD5s checked at app startup (APP_SPEC.md s.4, NFR-6). Data, not code: a repackaged model needs a new manifest, not a code change.",
+  "package_dir": "results_v3/package",
+  "package_files": {
+    "final_model.joblib": "a9c052fd8b07fe4d95c3cf3eb8eafc39",
+    "adaptation_config.json": "38cdb06ae654cc8fcb7424c94526254b",
+    "training_ranges_v3.json": "5a18d4531d898026aaca62b00d3e1819",
+    "app_features_v3.json": "ce3233c1ea34eac1de8e3c9795d6630c",
+    "rolling_config.json": "9a193f4c0eff014c952531b951fdf9eb"
+  },
+  "dataset_md5": "fb223b181139cfb1b533302e229ee9e3",
+  "demo": {
+    "path": "app/sample_data/f4_demo.csv",
+    "md5": "6b4a02ffcbc3e3a278921095424cc29a",
+    "rows": 957,
+    "created_by": "app/tools/make_f4_demo.py (2026-10-23), from data_v3/volve_17_5_rop_v3.csv"
+  },
+  "template": {
+    "path": "app/sample_data/rop_input_template.csv",
+    "md5": "34ffb4b8750b9727c49eb7695a567adb"
+  },
+  "validation_snapshot": {
+    "path": "app/static/validation_snapshot.json",
+    "md5": "f86ff74ec278e675f6c9d09775b8ae78",
+    "created_by": "app/tools/make_validation_snapshot.py (2026-10-26; lightgbm block added 2026-11-05; lightgbm wilcoxon added 2026-11-08), from the frozen results in its 'sources' (MD5 checked)"
+  },
+  "fonts": {
+    "source": "@ibm/plex-sans 1.1.0 and @ibm/plex-mono 2.5.0 (npm, woff2 + LICENSE.txt); TTF from the IBM/plex GitHub release assets of the same versions (ibm-plex-sans.zip, ibm-plex-mono.zip); SIL Open Font License 1.1",
+    "files": {
+      "IBMPlexSans-Regular.woff2": "5aaadb685d3cd9db53791e7341387dda",
+      "IBMPlexSans-SemiBold.woff2": "51d76d33ef858e0de4f2100395ed8618",
+      "IBMPlexMono-Regular.woff2": "b51685c998a007be0ac310beaf33c18d",
+      "IBMPlexSans-Regular.ttf": "4bc2240b8b83d97b8a9415f7cbaf56db",
+      "IBMPlexSans-SemiBold.ttf": "f75f5cc52c38dc7a331619fa4a8b32d5",
+      "IBMPlexMono-Regular.ttf": "6b63b3f38003b887aa8433d74a873844",
+      "LICENSE-IBMPlexSans.txt": "4d4949dda4b23922e334f0cbf6179065",
+      "LICENSE-IBMPlexMono.txt": "4d4949dda4b23922e334f0cbf6179065"
+    }
+  },
+  "frozen_references": {
+    "results_v3/modelling/f4_predictions_v3.csv": "6ccfe380e3c2aad04c7e2299fab5796e",
+    "data_v3/clean/volve_17_5_clean_v3.csv": "224287608118ffafd8113af265023834"
+  }
+}

@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.py[cod]
+.pytest_cache/
+
+# Editor, IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Not ignored on purpose: app/data/history.db is part of the submission
+# (an empty prediction history that the app uses).

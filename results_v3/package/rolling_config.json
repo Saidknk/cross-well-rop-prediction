@@ -1,0 +1,15 @@
+{
+  "method": "rolling_bias",
+  "window_m": 30,
+  "gap_m": 0,
+  "min_rows": 5,
+  "formula": "rolling(d) = max(p(d) + mean(y - p) over drilled depths in [d - G - W, d - G), 0), at least 5 depths",
+  "selected_by": "16_rolling_recalibration_v3.py (LOWO macro MAE over windows 30, 60, 100, 150 m)",
+  "final_lowo_macro_MAE": {
+    "30": 5.186052363163879,
+    "60": 5.945139166803523,
+    "100": 6.561659601613766,
+    "150": 7.0962802936865215
+  },
+  "dataset_md5": "fb223b181139cfb1b533302e229ee9e3"
+}

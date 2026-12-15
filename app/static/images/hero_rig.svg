@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-labelledby="hr-title hr-desc" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
+<title id="hr-title">Jack-up drilling rig and well path</title>
+<desc id="hr-desc">An offshore jack-up drilling rig standing on the sea. Below the seabed lie claystone layers, two thin hard limestone stringers and a sandstone layer. A well goes down from the rig; its 17.5-inch section is highlighted and ends in a drill bit.</desc>
+<defs>
+<clipPath id="hr-clip"><rect width="560" height="420" rx="14"/></clipPath>
+<linearGradient id="hr-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4ECF4"/><stop offset="1" stop-color="#F5F7F9"/></linearGradient>
+<linearGradient id="hr-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BCD2E5"/><stop offset="1" stop-color="#7FA2C3"/></linearGradient>
+<pattern id="hr-lat" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0L12 12M12 0L0 12" stroke="#52627A" stroke-width="1"/></pattern>
+<pattern id="hr-sand" width="10" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#C2A25E"/><circle cx="7" cy="6" r="1" fill="#C2A25E"/></pattern>
+<pattern id="hr-lime" width="16" height="7" patternUnits="userSpaceOnUse"><path d="M0 0.5H16M8 0.5V7" stroke="#AEB8C4" stroke-width="0.8"/></pattern>
+</defs>
+<g clip-path="url(#hr-clip)">
+<rect width="560" height="420" fill="url(#hr-sky)"/>
+<circle cx="474" cy="58" r="20" fill="#F1E4C6"/>
+<g fill="#FFFFFF" opacity="0.9"><ellipse cx="380" cy="46" rx="34" ry="9"/><ellipse cx="402" cy="39" rx="20" ry="8"/><ellipse cx="96" cy="40" rx="28" ry="7"/></g>
+<!-- sea -->
+<path d="M0 150q20-5 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0V214H0Z" fill="url(#hr-sea)"/>
+<path d="M0 150q20-5 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#E9F1F8" stroke-width="2"/>
+<!-- jack-up legs (back leg lighter) -->
+<g opacity="0.5"><rect x="199" y="50" width="12" height="162" fill="url(#hr-lat)"/><path d="M199 50V212M211 50V212" stroke="#52627A" stroke-width="2"/></g>
+<rect x="114" y="46" width="14" height="166" fill="url(#hr-lat)"/>
+<path d="M114 46V212M128 46V212" stroke="#3E5470" stroke-width="2.4"/>
+<rect x="282" y="46" width="14" height="166" fill="url(#hr-lat)"/>
+<path d="M282 46V212M296 46V212" stroke="#3E5470" stroke-width="2.4"/>
+<!-- riser from the drill floor to the seabed -->
+<path d="M245 136V208" stroke="#6E7B8D" stroke-width="3"/>
+<!-- water over the submerged legs and riser -->
+<rect x="0" y="153" width="560" height="61" fill="#8FB0CF" opacity="0.32"/>
+<!-- rock layers below the seabed (dipping gently to the right) -->
+<path d="M0 206C180 202 380 214 560 212V420H0Z" fill="#C9D0D9"/>
+<path d="M0 262C180 258 380 270 560 268V420H0Z" fill="#E6EAF0"/>
+<path d="M0 262C180 258 380 270 560 268V420H0Z" fill="url(#hr-lime)"/>
+<path d="M0 270C180 266 380 278 560 276V420H0Z" fill="#B6C0CC"/>
+<path d="M0 322C180 318 380 330 560 328V420H0Z" fill="#E6CF9A"/>
+<path d="M0 322C180 318 380 330 560 328V420H0Z" fill="url(#hr-sand)"/>
+<path d="M0 366C180 362 380 374 560 372V420H0Z" fill="#E6EAF0"/>
+<path d="M0 366C180 362 380 374 560 372V420H0Z" fill="url(#hr-lime)"/>
+<path d="M0 373C180 369 380 381 560 379V420H0Z" fill="#A8B2BF"/>
+<path d="M0 206C180 202 380 214 560 212" fill="none" stroke="#A89F88" stroke-width="1.5"/>
+<!-- spudcans -->
+<path d="M110 204H132L127 212H115Z M278 206H300L295 214H283Z" fill="#3E5470"/>
+<!-- hull, quarters, helideck, crane -->
+<path d="M100 112H310L300 136H110Z" fill="#2F4560"/>
+<path d="M104 121H306" stroke="#4C6380" stroke-width="2"/>
+<rect x="112" y="86" width="58" height="26" fill="#EEF2F6" stroke="#8695A8"/>
+<g fill="#8FA6BF"><rect x="117" y="92" width="6" height="4"/><rect x="127" y="92" width="6" height="4"/><rect x="137" y="92" width="6" height="4"/><rect x="147" y="92" width="6" height="4"/><rect x="157" y="92" width="6" height="4"/><rect x="117" y="101" width="6" height="4"/><rect x="127" y="101" width="6" height="4"/><rect x="137" y="101" width="6" height="4"/><rect x="147" y="101" width="6" height="4"/><rect x="157" y="101" width="6" height="4"/></g>
+<path d="M94 82H152L148 86H98Z" fill="#5B6B80"/>
+<path d="M100 86L112 100" stroke="#5B6B80" stroke-width="2"/>
+<rect x="176" y="94" width="7" height="18" fill="#5B6B80"/>
+<path d="M179 96L208 58" stroke="#C98A1B" stroke-width="3" stroke-linecap="round"/>
+<path d="M208 58V76" stroke="#5B6B80" stroke-width="1"/>
+<!-- derrick on the drill floor -->
+<rect x="220" y="104" width="50" height="8" fill="#3E5470"/>
+<path d="M226 104L239 26M264 104L251 26" stroke="#2F4560" stroke-width="2.4" fill="none"/>
+<path d="M226 104L260.7 84L232.7 64L254.2 45L239 26M264 104L229.3 84L257.3 64L235.8 45L251 26M229.3 84H260.7M232.7 64H257.3M235.8 45H254.2" stroke="#52627A" stroke-width="1.2" fill="none"/>
+<rect x="235" y="20" width="20" height="6" fill="#2F4560"/>
+<!-- well: casing below the seabed (grey), then the 17.5-inch section (accent) ending in the bit -->
+<path d="M245 206V252" stroke="#8C96A5" stroke-width="8"/>
+<path d="M238 252L241 245V252Z M252 252L249 245V252Z" fill="#5B6B80"/>
+<path d="M245 252C245 305 262 345 310 378L338 397" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" opacity="0.85"/>
+<path d="M245 252C245 305 262 345 310 378L338 397" fill="none" stroke="#1F3A5F" stroke-width="8" stroke-linecap="round"/>
+<g transform="translate(344 402) rotate(-56) scale(1.35)">
+<path d="M-8-5H8L7 3Q0 12-7 3Z" fill="#17233D"/>
+<circle cx="-4" cy="4" r="2.2" fill="#C98A1B"/><circle cx="4" cy="4" r="2.2" fill="#C98A1B"/><circle cx="0" cy="8" r="2.2" fill="#C98A1B"/>
+</g>
+<path d="M354 334L300 362" stroke="#1F3A5F" stroke-width="1.2"/>
+<text x="358" y="334" font-size="14" font-weight="600" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">17.5-in section</text>
+</g>
+</svg>

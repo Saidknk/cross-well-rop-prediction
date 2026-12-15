@@ -1,0 +1,124 @@
+{
+  "note": "Feature list and units for the app (v3 step 14). Order = model input order; read from adaptation_config.json and DATASET_CARD_v3.md s.1. Engineered features are computed by the app from the raw inputs; missing values are filled by the model pipeline's median imputer.",
+  "model_file": "final_model.joblib",
+  "model_md5": "a9c052fd8b07fe4d95c3cf3eb8eafc39",
+  "adaptation_config": "adaptation_config.json",
+  "adaptation_config_md5": "38cdb06ae654cc8fcb7424c94526254b",
+  "training_ranges": "training_ranges_v3.json",
+  "training_ranges_md5": "5a18d4531d898026aaca62b00d3e1819",
+  "dataset_md5": "fb223b181139cfb1b533302e229ee9e3",
+  "target": {
+    "name": "rop",
+    "unit": "m/h"
+  },
+  "features": [
+    {
+      "name": "depth_m",
+      "unit": "m MD",
+      "description": "measured depth (1 m bin)",
+      "input": true
+    },
+    {
+      "name": "wob",
+      "unit": "t",
+      "description": "weight on bit (1 t = 9.80665 kN)",
+      "input": true,
+      "valid_range": [
+        0.0,
+        50.0
+      ]
+    },
+    {
+      "name": "rpm",
+      "unit": "rev/min",
+      "description": "bit RPM (surface RPM; surface + motor RPM in motor wells)",
+      "input": true,
+      "valid_range": [
+        0.0,
+        300.0
+      ]
+    },
+    {
+      "name": "torque",
+      "unit": "kN.m",
+      "description": "surface torque",
+      "input": true,
+      "valid_range": [
+        0.0,
+        80.0
+      ]
+    },
+    {
+      "name": "spp",
+      "unit": "kPa",
+      "description": "standpipe pressure",
+      "input": true,
+      "valid_range": [
+        0.0,
+        50000.0
+      ]
+    },
+    {
+      "name": "flow",
+      "unit": "L/min",
+      "description": "flow rate in",
+      "input": true,
+      "valid_range": [
+        0.0,
+        7000.0
+      ]
+    },
+    {
+      "name": "mud_density",
+      "unit": "g/cm3",
+      "description": "mud density in",
+      "input": true,
+      "valid_range": [
+        0.8,
+        2.5
+      ]
+    },
+    {
+      "name": "hook_load",
+      "unit": "kN",
+      "description": "hook load",
+      "input": true,
+      "valid_range": [
+        0.0,
+        5000.0
+      ]
+    },
+    {
+      "name": "inclination",
+      "unit": "deg",
+      "description": "well inclination",
+      "input": true,
+      "valid_range": [
+        0.0,
+        90.0
+      ]
+    },
+    {
+      "name": "wob_x_rpm",
+      "unit": "t x rev/min",
+      "description": "engineered",
+      "formula": "wob * rpm",
+      "input": false
+    },
+    {
+      "name": "rotary_power_kW",
+      "unit": "kW",
+      "description": "engineered",
+      "formula": "2 * pi * rpm * torque / 60",
+      "input": false
+    },
+    {
+      "name": "hydraulic_power_kW",
+      "unit": "kW",
+      "description": "engineered",
+      "formula": "spp * flow / 60000",
+      "input": false
+    }
+  ],
+  "reliability_flag": "row flagged when any feature is outside training_ranges_v3.json [p1, p99]"
+}
